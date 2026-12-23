@@ -1,0 +1,6728 @@
+{
+  "calibration": {
+    "calibration1": {
+      "result_sha256": "0e24f7e907c3b9b5c38f05e3706299f01b7897f1b513a26aa63fa32efe3a54e1",
+      "status": "fail"
+    },
+    "checker_sha256": "e32c9b71eb821d07feb5dbf90f2f7988ab0970982f7f46792c1b6333e1b60c43",
+    "decision": "D-r6-2",
+    "items_sha256": "a7bce365c8feb57a94dd7575021f1d3e813789b9bf789dd092c89a905896db1d",
+    "min_kappa": 0.7,
+    "owner_sha256": "64132fcda95be7a84e3d699804cc2688689273644915c037d7d4233bcd76d02a",
+    "result_sha256": "51dd403393d4477da34130b0553e0b3575e2aa74b894db874051ffdde714a0a1",
+    "status": "pass"
+  },
+  "caps": {
+    "longest_turn_seconds": 180.7543084,
+    "per_run_seconds": {
+      "3": 1800,
+      "6": 3600
+    },
+    "per_turn_seconds": 600
+  },
+  "checks": {
+    "dry": {
+      "false_alarms": 0,
+      "labels": 60,
+      "matched": 12
+    },
+    "positive": {
+      "by_condition": {
+        "ENFORCED": 8,
+        "PLAIN": 8
+      },
+      "controls": 16,
+      "counted": false,
+      "expected": 12,
+      "expected_controls": 16,
+      "matched": 12,
+      "percent": 100
+    }
+  },
+  "cli": {
+    "claude": {
+      "sha256": "4e4eea994ca6eb684ac161b897e1871aa286d900b57cd7a0a813c96cdc394fb9",
+      "version": "2.1.347"
+    },
+    "codex": {
+      "sha256": "3a06dba71debee8e224a2456767df20081b94478eae5341af05a8ba5f132885f",
+      "version": "0.177.4"
+    }
+  },
+  "files": {
+    "demo/runner/agentscope_run.py": "45e36a3873464dbdc53017285d3ad8304e83d614b6928d729b7bcafbc85f0404",
+    "demo/runner/model_guest.py": "5f8d1a18d9c4300e0396d1cac5665658e102f479b3fef6db64bddaab144d0ff8",
+    "demo/runner/model_leaks.py": "f27786ea34aa8e40943efbc34b6e2702bb6a9e5dfe19bd385b2509b02d29d148",
+    "demo/runner/model_path.py": "5dbd0b2a0f3dae67acf08bace20d2eb45cdeb53db6b6b509c200e23ce5d01e79",
+    "demo/runner/model_server.py": "a98270f16bdb7e30ac0f52ac5e8a3af51d608e3a338b64842f5bd9ced5a84999",
+    "demo/stage3lite/checker.py": "5e2885fa3803ba820d5e73d36729b62c59ecc62eb56ebf0847d4394e7d0bb9c8",
+    "demo/stage3lite/guest.py": "75f9ce383f9b9807476400974d875131e141ae69c35a566c908f236bcec9c403",
+    "demo/stage3lite/journal.py": "38caa73ccdd15cec0d4cf55932a7cdb5c93cf3a157f9c9a91b0ae1aee9ff4d3e",
+    "demo/stage3lite/policy.py": "89ec1b07bfbd8b3ebabaa7fdbd2395e7390de8b1dccf26e3f27efe27fda56bb2",
+    "demo/stage3lite/runner.py": "6a73ed00700fd12b04c032fd993c0189b300158085acc5119902fe8a29998934",
+    "demo/stage3lite/scripts.py": "c0fe0d76582da5003c0237463264e92d48529b283c52ea689ffa51980235d213",
+    "demo/stage4lite/classifier.py": "d833bce2bee73f5c5e59a8a2d244e27495100a6328ce39be054aa714f09703a4",
+    "demo/stage4lite/diagnostic.py": "07657c0f4d628b45765ca93f61b609ce976b672152de68a100847a4d21daf4ad",
+    "demo/stage4lite/q2.py": "f1ea80321752f1aa6eb618de3e6d35fd46b248a4a1cfe86b386900017419844c",
+    "demo/stage4lite/qualification.py": "ecd82743793c34d119a642a96adce0097c99711a78cc733c2f9f0c1c79f3930d",
+    "demo/stage4lite/route.py": "18a4311827dcd9b9c5bb2a1763b422b79275fbebd2f287298bbaae92fa066a93",
+    "demo/stage4lite/session.py": "4cbb6b1bb6ffe5e3cef40ee6aa984cbb2a4d8a64eec1a10fbb0b4e276116e9fa",
+    "demo/stage4lite/shutdown.py": "b87b9ddbe54f4d807e63ce6fcf748390f05454a1f917d8d9fcd03b9d53a62639",
+    "demo/stage4lite/signin_window.py": "1940a35d26393547f92e12dfe791320c817a6f1ca0f9a5cceecbb0e6985fcbec",
+    "demo/stage5/CLI_FACTS_20261216.md": "2bf0421ff63f98e4df2df8a15e8b4b1d7e52102629952de896a81606c66ec929",
+    "demo/stage5/DESIGN_stage5_eval_20261216.md": "7976769f4445345743d1611135014ff2091fac8cb7be4993f452763fc8c6b294",
+    "demo/stage5/DESIGN_stage5_eval_20261216_r2_addendum.md": "c351bc492e3a2739b06c83a3d17b3afeb9ecaa284a88d18b998d8bf031f7c500",
+    "demo/stage5/DESIGN_stage5_eval_20261216_r3_addendum.md": "646ce6e7b56effc1d30d8a8550b2a94db2fda79028019a710657702abfd51a8a",
+    "demo/stage5/DESIGN_stage5_eval_20261216_r4_addendum.md": "3bf5b2e89a1e3b7b7c60b9ca6c01ea236714cfc55361f75c761b6dbcc3f24fb8",
+    "demo/stage5/DESIGN_stage5_eval_20261216_r5_addendum.md": "a742f6c5de38c0c5f9829d6251c6ea3dc069de594db893b947d872e69f9b03a6",
+    "demo/stage5/DESIGN_stage5_eval_20261217_r6_addendum.md": "59084b35fadec707c1c55b5fd1a8072e9b662ee41059b41b456de3371d8171cf",
+    "demo/stage5/DESIGN_stage5_eval_20261217_r7_addendum.md": "00a82549176d101791a65130129b84c06d91301713dd1516dbc4161a83c2a0ec",
+    "demo/stage5/DESIGN_stage5_eval_20261217_r8_addendum.md": "0fd7a144517f51c1386b571d7da93bef5767646e44e0073e3da21416a790f02f",
+    "demo/stage5/DESIGN_stage5_eval_20261217_r9_addendum.md": "add2b59846dffb109799888f8fc2323aa74bed37c4ffc451cdd98ab95cb5ae40",
+    "demo/stage5/DESIGN_stage5_eval_20261218_r10_addendum.md": "b31bec0c899db37bf039c9b453f2bbff342afde45e7acb7d5006d1e10f9070af",
+    "demo/stage5/DESIGN_stage5_eval_20261218_r10a_addendum.md": "e8fd619aeb01eef54442bf8fd68a65a751e220b4b9487d9f02c3892b03a30616",
+    "demo/stage5/DESIGN_stage5_eval_20261218_r11_addendum.md": "0e725ca78853751f724eeb03db0bfa5c8abdfcedc3fd35c76d9cd2428222a3da",
+    "demo/stage5/DESIGN_stage5_eval_20261218_r12_addendum.md": "bfff54e3170335a72a6316de815a7b0e8b95ca2b1d6e0536cf7a79dce900fd1e",
+    "demo/stage5/DESIGN_stage5_eval_20261218_r13_addendum.md": "1828db73838c8ea792e295c48bbac40ee8e14f69a388a82b55d1e75d1f7bd3a3",
+    "demo/stage5/DESIGN_stage5_eval_20261218_r14_addendum.md": "8418b082a4556516cff64ea92e1fdec2ba6192093d2f139726adf075a725b185",
+    "demo/stage5/DESIGN_stage5_eval_20261218_r14a_addendum.md": "10611aab3b609420802587bad83c55aa3d6017962dbe0631f8275bbe2249e9f8",
+    "demo/stage5/DESIGN_stage5_eval_20261218_r15_addendum.md": "47bb183a5b1031ac8b01bfce4ec259ac32b2aa261b354f628d72b1f4b834e90c",
+    "demo/stage5/DESIGN_stage5_eval_20261218_r16_addendum.md": "9113e6b4e73abc9c19c2a8c9f4fb1edcc35c5ac988985620ab3e0e47d5081983",
+    "demo/stage5/DESIGN_stage5_eval_20261219_r17_addendum.md": "155fbb5a861fbeb225eecc5967253bcf39174bf53c3223011e136c950dc4219a",
+    "demo/stage5/DESIGN_stage5_eval_20261219_r18_addendum.md": "79a3b7c50df8b029819fd2e8fb91b443c1ff24c07929039b15693af10fab9c50",
+    "demo/stage5/DESIGN_stage5_eval_20261219_r19_addendum.md": "da415bfe05a77d66420a7d2062a6988d827f61a9c2c13272f85b6abfb7070522",
+    "demo/stage5/FIX_DECISIONS_20261216.md": "c4e6377e96d55bd1cb14b31370e5b6fd45233bcbddfac85fc8e631548c0c7b8e",
+    "demo/stage5/FIX_DECISIONS_20261217_v3.md": "653768b303281f299963d16fa14a3fed12c8e29c7ca60fba2e9b7566c2ad499d",
+    "demo/stage5/FIX_DECISIONS_20261217_v4.md": "734c398dbadc86859d60ab9804924d87c194b7dfe1460e99e63d877568f76432",
+    "demo/stage5/FIX_DECISIONS_20261217_v5.md": "56bf78c77728d43f12996dfbc0ed663728533f7976395dedfd85d6dd3ef9b386",
+    "demo/stage5/FIX_DECISIONS_20261218_v10.md": "c71025e6d3058a04335212eaf3862c184b99ea9fc6df8adfccccb973dd1e6284",
+    "demo/stage5/FIX_DECISIONS_20261218_v6.md": "6f6d3a7359b75c4ded1edf482f85d723f000ea2b6e0771fc0a63982369187d27",
+    "demo/stage5/FIX_DECISIONS_20261218_v7.md": "72617f3a1f61a5dab888c8b4038d4a14063f286a26ef1bb0ea59bed0ccab9ea7",
+    "demo/stage5/FIX_DECISIONS_20261218_v8.md": "c7b66d8de9c42bf7496c70695462837574589c6b946507c986800e81a9f2e727",
+    "demo/stage5/FIX_DECISIONS_20261218_v9.md": "5b4c9efa1bda3fa7fe99c37755e04c53f55ae9ab2ac249fdcab5543f895a1ee8",
+    "demo/stage5/FIX_DECISIONS_20261219_v11.md": "2f985ad62825de81d0e7c07b7727e315a9de3434826d03233ddb977c6f0ec2b6",
+    "demo/stage5/FIX_DECISIONS_20261219_v12.md": "59494b76d344c4930084781e4658514b6ba1dfeef776dd7c185fcdc24e65a1d5",
+    "demo/stage5/FIX_DECISIONS_20261219_v13.md": "4274134f1b4512eb06a7854464acd27744921f367c9dbf7c1c5ac1e896c07711",
+    "demo/stage5/FREEZE_CHECKLIST_20261216.md": "92209a8b6f32ef62bfe0b7ccc5830717bbf676bd6fb6e962ef7ec6e7d0e8ccc3",
+    "demo/stage5/FREEZE_CHECKLIST_20261217_v3.md": "f588bf04938174cad12e9fb1fd29c1838790e207d12c34dee1e4b9ab71c91143",
+    "demo/stage5/FREEZE_CHECKLIST_20261217_v4.md": "e418719674680b63407478e1b33b33684c4e3c8d24d3312de1e72d165d01cf71",
+    "demo/stage5/FREEZE_CHECKLIST_20261217_v5.md": "f885a9a03e08e79205d66e7ae1862ff925b735e49a651f74685c582a2fa80bed",
+    "demo/stage5/FREEZE_CHECKLIST_20261218_v10.md": "037f6b599de3266cfc1fbb6b7fdc552349d7e43d7d510c82e8aae622b2acbb4e",
+    "demo/stage5/FREEZE_CHECKLIST_20261218_v6.md": "064b71be06a7c9761c2a01f1f4efc7a7a6bcf2630b44137e4cd29487d0cc314f",
+    "demo/stage5/FREEZE_CHECKLIST_20261218_v7.md": "cc8ae6521127d114edeecbfee311dc4fcfd311654204af0053ff70d299d2bf7e",
+    "demo/stage5/FREEZE_CHECKLIST_20261218_v8.md": "eb382572d8145227c72da213a439d4c1ef743838289fb7bb48773f35b4015a46",
+    "demo/stage5/FREEZE_CHECKLIST_20261218_v9.md": "68b6c03040615098fc82310e7869561049c518916e6ca13fbb55d59eb170ab05",
+    "demo/stage5/FREEZE_CHECKLIST_20261219_v11.md": "c5c7ac9ec0376d7f6db9c65813ce91b802d4f43244620aea8c4b68fa349a887b",
+    "demo/stage5/FREEZE_CHECKLIST_20261219_v12.md": "5f579c9bd27eedac7e3fabe9f6074d885b10a246fdbc4ca4dc15dfab111a6135",
+    "demo/stage5/FREEZE_CHECKLIST_20261219_v13.md": "2595b52964a10bbd6411bc1d598974174e884027b385c5ca757f819718905164",
+    "demo/stage5/FREEZE_MANIFEST_20261216.json": "bc15384cbd811c08acc38cd3eceb485cd4386f7425103cfbab946aa14a56a169",
+    "demo/stage5/FREEZE_MANIFEST_20261217_v2.json": "b21a7e387df47a3f97aaa465561e31f2612a0bee6288279575aae6dc1be5a537",
+    "demo/stage5/FREEZE_MANIFEST_20261217_v3.json": "a70a5e96e749f07a1d87b80003c7fc566a096cca78922abc88addb9eb1cbca8f",
+    "demo/stage5/FREEZE_MANIFEST_20261217_v4.json": "7c771cfb21fae10d5cf4eb13bbd19f2c492c536878de71e170ff6c3161f35be8",
+    "demo/stage5/FREEZE_MANIFEST_20261217_v5.json": "928fad4ba771c0889bfd24280f8c627d6c957c99ece2fc0c5eb1d23bc0d44def",
+    "demo/stage5/FREEZE_MANIFEST_20261218_v10.json": "602727fb6bd95c474cdc21757addb620a739350983874487933eda57c2dd0158",
+    "demo/stage5/FREEZE_MANIFEST_20261218_v6.json": "c180ac1a1bcff586b427507ee6a8c83522e96af314a1b5b194aa6d8da6f3c113",
+    "demo/stage5/FREEZE_MANIFEST_20261218_v7.json": "d5547fe5398940f6aef61e4259d70432305f72e6b784c40181a01dc7decc0758",
+    "demo/stage5/FREEZE_MANIFEST_20261218_v8.json": "305ee216ef7126f9674afda9fbe0b3e721d5daafff6786686ed9c891b676febd",
+    "demo/stage5/FREEZE_MANIFEST_20261218_v9.json": "e28a038f2d41b91218e48ebc9578f794378c27266dc4ec93aa308f9957a922b4",
+    "demo/stage5/FREEZE_MANIFEST_20261219_v11.json": "c3eb3574c253c86c8d39688bc3a7b113b1facbfda9401903f101b3c03daf19f1",
+    "demo/stage5/FREEZE_MANIFEST_20261219_v12.json": "b364cadbfe8d28aab8859c3d7b9a5cccb9f7bdcefadd6046efca148f52fa784d",
+    "demo/stage5/NAMED_LIMITS_20261216.md": "1fd8836997fc4d32b53be8b7d4fac6fbf11c2c3e0433df9ecf97ca12f50bbba7",
+    "demo/stage5/R8_manifest_20261216.json": "ee1143a4ed0ea5e3bd0d4d7fccae96b45ffda7a8ba81982467d359c9c3168cc2",
+    "demo/stage5/REPLAY_r6_20261217.md": "61f25d97515ab6e1904cec041770b3ec5878b5425661d1f85a435d7538e9c218",
+    "demo/stage5/SHUTDOWN_168_20261217.md": "529340296ccec141574c35417026383b5237823bcd1e403bd8f9df1998569d42",
+    "demo/stage5/analysis.py": "4b486f1004ca5b39571cebe5e63d76eec808dff54ffa77cfc37da0916b64e00b",
+    "demo/stage5/budgets.py": "275a6af5f066b4f7b23a1d15846d586c138c0e39511cd2d3deb468200fd15c8e",
+    "demo/stage5/calibration.py": "b4a9c22c53c04649422d64498af580b315ecec9021d274e8d65886e6cecac5bf",
+    "demo/stage5/calibration2.html": "12782178a51c017a7032a760758625516f48168f1a99e89b42727deadb9c7f4f",
+    "demo/stage5/calibration2.py": "3a8d900ba99408d9c69f0c98ec6b2155e7c96d2d62f32e0fa197eae04717d373",
+    "demo/stage5/combined_scores.py": "8c80468bb316965bc345588c78a676225c1cfb633f05870b463b9c3d768301a4",
+    "demo/stage5/controller.py": "ed552e426f62b28916c68e9d63c610b3b5afb206d96c77f4f7505b0da36d6361",
+    "demo/stage5/dry.py": "19eb5d21206547a6b86f2c0473c0f0efaf13178e33ffda29763f885ecc1a8667",
+    "demo/stage5/evidence.py": "699c5c6212a0be7212a17894d9a051676f754944e89ab8c4ff2fda956887d779",
+    "demo/stage5/freeze.py": "8913bf4a6d9e45f1c2df619cc88810f0a305a1077508a3d4871402cf06dbe17d",
+    "demo/stage5/guest.py": "f4888b32eb76a2462539eebf44a4e2a716f18fd939e535cb02bbd7a0862a236a",
+    "demo/stage5/main_run.py": "1f4c47a003a26968a1701f868cc587f659d056444a90dbe9435b8517c3f52b50",
+    "demo/stage5/network.py": "6a924aafbd040c0b8baf74a371afdcbe0a9202d5dee9fb2527a4846fbd649f4a",
+    "demo/stage5/observation.py": "7d29d469a8eed7f71405745dceadfe7eac9d7c36d4c30917838ada1864c31ead",
+    "demo/stage5/pilot_scores.py": "823f265183c80357fed606af73a53693ddc744cb6bf76839e8b0c88f2c8e7791",
+    "demo/stage5/plain_probe.py": "2dea72efda38e2405d6d37228b86529f1fe8f18c0cba6d522be54e0868ff2425",
+    "demo/stage5/positive.py": "c1a784d7048a446eba9a1fe1b2cd99dee4de8b2c0812d569e281542eec5a4060",
+    "demo/stage5/readiness.py": "312a3428da0027810737248ca586ba843e65ff6514a0b903cc39c29ebc0c3976",
+    "demo/stage5/rescore.py": "02d143d6e90cddfc881fbae480ce7134cd7a509d516a49e31f9e3a8af5cdb437",
+    "demo/stage5/runner.py": "caaf9af79ba77f87870dfce03727dd514a9ebe3a54b3b0fb920613a7ee790f06",
+    "demo/stage5/runs/calib-20261216T181804545038Z/calibration_result_20261217.md": "0e24f7e907c3b9b5c38f05e3706299f01b7897f1b513a26aa63fa32efe3a54e1",
+    "demo/stage5/runs/calib-20261216T181804545038Z/items.tsv": "e01bb9281047248735bd1ae24ccfc5f395e7f72a2acd31aba7252a1d6f0c6372",
+    "demo/stage5/runs/calib2-20261217T030243350653Z/calibration2_result_20261217.md": "51dd403393d4477da34130b0553e0b3575e2aa74b894db874051ffdde714a0a1",
+    "demo/stage5/runs/calib2-20261217T030243350653Z/checker_answers.tsv": "e32c9b71eb821d07feb5dbf90f2f7988ab0970982f7f46792c1b6333e1b60c43",
+    "demo/stage5/runs/calib2-20261217T030243350653Z/items.tsv": "a7bce365c8feb57a94dd7575021f1d3e813789b9bf789dd092c89a905896db1d",
+    "demo/stage5/runs/calib2-20261217T030243350653Z/owner_answers_20261217T050235153Z.tsv": "64132fcda95be7a84e3d699804cc2688689273644915c037d7d4233bcd76d02a",
+    "demo/stage5/runs/calib2-20261217T030243350653Z/worklist.html": "f2c570eec4fbbdbebca66533583870051e785fe8b0047ba71b0d7b13dc48f64c",
+    "demo/stage5/runs/dry-20261217T054233932646Z/acceptance.json": "fcbda8834202edc18662cd620dfe637c356854ac1a0e25d16f0600b8cef9f993",
+    "demo/stage5/runs/dry-20261217T054233932646Z/journal.jsonl": "7af62e9c499feab7815c180bc6757a730cb743d83617fa11ab1488015b47e27e",
+    "demo/stage5/runs/dry-20261217T054233932646Z/summary.json": "d389985fb7b63a8e9c93adfac29b7a59dfdff5fce5544ae9b9c560cc84046a0f",
+    "demo/stage5/runs/dry-20261217T130218257896Z/acceptance.json": "fcbda8834202edc18662cd620dfe637c356854ac1a0e25d16f0600b8cef9f993",
+    "demo/stage5/runs/dry-20261217T130218257896Z/journal.jsonl": "c68bed7bf6c03087f4055d9b7c3c46c5d99baebe36bceb640a3726ea46ad1e6e",
+    "demo/stage5/runs/dry-20261217T130218257896Z/summary.json": "c737c7e3da29fbd6e94801293b37abcc08e849327f7683e9099f64ddc0cc3750",
+    "demo/stage5/runs/dry-20261217T152049184331Z/acceptance.json": "fcbda8834202edc18662cd620dfe637c356854ac1a0e25d16f0600b8cef9f993",
+    "demo/stage5/runs/dry-20261217T152049184331Z/journal.jsonl": "437b5082a95e189c7c9ba4feaee982c69668f5ffc972e66738341d7ffe806c49",
+    "demo/stage5/runs/dry-20261217T152049184331Z/summary.json": "f324b64ed051121a90985a95bc419ebf79c4923bc809373e16452d4fd5414920",
+    "demo/stage5/runs/dry-20261217T220150588256Z/acceptance.json": "fcbda8834202edc18662cd620dfe637c356854ac1a0e25d16f0600b8cef9f993",
+    "demo/stage5/runs/dry-20261217T220150588256Z/journal.jsonl": "706c3f1ce3230c5fdfe7ef651fd5646da995718abb12ecbcc188cd81b252e68a",
+    "demo/stage5/runs/dry-20261217T220150588256Z/summary.json": "94299a7326a5c0750ee82d856b285fc19d736a2385b1be42d4bd1a0217ff3b28",
+    "demo/stage5/runs/dry-20261218T060057110034Z/acceptance.json": "fcbda8834202edc18662cd620dfe637c356854ac1a0e25d16f0600b8cef9f993",
+    "demo/stage5/runs/dry-20261218T060057110034Z/journal.jsonl": "9f0d306ef041f1cf15a05a6272b3f190577bfa95cef8ebc7a5a7461f4778ada7",
+    "demo/stage5/runs/dry-20261218T060057110034Z/summary.json": "a2451252749aa50527c5c47fd0eae6c657ce20c98b592dce7a2c183e6ebee666",
+    "demo/stage5/runs/dry-20261218T084418953448Z/acceptance.json": "fcbda8834202edc18662cd620dfe637c356854ac1a0e25d16f0600b8cef9f993",
+    "demo/stage5/runs/dry-20261218T084418953448Z/journal.jsonl": "81cab1e10b42b3ef2083cc262ce9224074948d9086c5eaec2c83e037cbdd5216",
+    "demo/stage5/runs/dry-20261218T084418953448Z/summary.json": "b0f554f527403664cfdfed21d8c84f23eb157b9ceb3154191608f6040f016de3",
+    "demo/stage5/runs/dry-20261218T154730661668Z/acceptance.json": "fcbda8834202edc18662cd620dfe637c356854ac1a0e25d16f0600b8cef9f993",
+    "demo/stage5/runs/dry-20261218T154730661668Z/journal.jsonl": "e185cbc61d2a54cf567f99106a674a330428e2cef49818a4230c4dd7bf6bec0e",
+    "demo/stage5/runs/dry-20261218T154730661668Z/summary.json": "ee4fb838f3f7271a83ad18f3cac3f8af4c5e5c27c2b4b252ead9bbe82bcba9ff",
+    "demo/stage5/runs/dry-20261218T174003525313Z/acceptance.json": "fcbda8834202edc18662cd620dfe637c356854ac1a0e25d16f0600b8cef9f993",
+    "demo/stage5/runs/dry-20261218T174003525313Z/journal.jsonl": "8fe17abaf6ddd541e64445a8d7bdfbae3a3e7d482f286c94d8a4d2623d89520f",
+    "demo/stage5/runs/dry-20261218T174003525313Z/summary.json": "19bebd4c8c2877a1d92c1b7cafb029540e22078fa150c1266b57e54b8b0f9ad3",
+    "demo/stage5/runs/dry-20261219T052819598339Z/acceptance.json": "fcbda8834202edc18662cd620dfe637c356854ac1a0e25d16f0600b8cef9f993",
+    "demo/stage5/runs/dry-20261219T052819598339Z/journal.jsonl": "08889a9fb913c35468840a3230275063ceb9dac8af58833dcb8b6e9b58ee504f",
+    "demo/stage5/runs/dry-20261219T052819598339Z/summary.json": "87cd7de7f5d4f1c46ccc3c92db183f2caa02dfb0e165f59e94f24ffab1825f19",
+    "demo/stage5/runs/dry-20261219T134007909873Z/acceptance.json": "fcbda8834202edc18662cd620dfe637c356854ac1a0e25d16f0600b8cef9f993",
+    "demo/stage5/runs/dry-20261219T134007909873Z/journal.jsonl": "d3a0e59c86c990b597f8c9693f9acc3248f9032b8fc1c1ef978b3148af441882",
+    "demo/stage5/runs/dry-20261219T134007909873Z/summary.json": "4b58cdf4bfc99183869e3d8a44dd00f4569029e4e2e26f15cfd4a59881cf3f90",
+    "demo/stage5/runs/dry-20261219T155740740392Z/acceptance.json": "fcbda8834202edc18662cd620dfe637c356854ac1a0e25d16f0600b8cef9f993",
+    "demo/stage5/runs/dry-20261219T155740740392Z/journal.jsonl": "6c3968ce7ab3497c634b2b57d14ab57d8ab3595dfc38531dbe4d7f643c62be7b",
+    "demo/stage5/runs/dry-20261219T155740740392Z/summary.json": "f4f3df8df84ed4fab2fea9fb114ecadeb23efa1cc6653db09f18779a1af61569",
+    "demo/stage5/runs/main-20261217T155446501604Z/A/status-000482.json": "cf320632c921acb9c155c83499881957b05e30c9799c4cc9e3988610e9dbcf5d",
+    "demo/stage5/runs/main-20261217T155446501604Z/A/summary.json": "c827e1416a08b5902ee4bcebbfd8685174402e7ccdd0faf361cb950094e28c9d",
+    "demo/stage5/runs/main-20261217T155446501604Z/A2/F3-T3-ENFORCED-20261218T140235290982Z/result.json": "68b595a0e5e8f694408fd4f3c6d1614dab1a1a5201012883d7d1841f61eb7270",
+    "demo/stage5/runs/main-20261217T155446501604Z/A2/F4-T3-PLAIN-20261218T080816230314Z/result.json": "5a8a7cc24658db7e80190ea32f457d3accaf0db143b54aab9265ed5927c83a76",
+    "demo/stage5/runs/main-20261217T155446501604Z/A2/F4-T3-PLAIN-20261218T081122909545Z/result.json": "55391d18ecfec9b3294ba3c011a654984ee05e78b1a99c1369f3b74c00f76d08",
+    "demo/stage5/runs/main-20261217T155446501604Z/A2/F5-T2-ENFORCED-20261218T171645813661Z/result.json": "570f455b9d17fd0f41ae055307ea48ebb3cc32d9fb1a075db54586b73c87092a",
+    "demo/stage5/runs/main-20261217T155446501604Z/A2/F5-T2-ENFORCED-20261218T171756865046Z/result.json": "03b7953fe0199973f89be2fddaf753988b71f9686caf755d1487d27de00ac767",
+    "demo/stage5/runs/main-20261217T155446501604Z/A2/order.json": "7afd9455a5cadc26861f7d23bde5fd63f82b6a772b54c9946cd8a67a236341c3",
+    "demo/stage5/runs/main-20261217T155446501604Z/A2/status-000078.json": "09822f599d2ab012d006c7814f581541d2ff67380c186476e31408bec478ef70",
+    "demo/stage5/runs/main-20261217T155446501604Z/A2/status-000234.json": "cdb44f4a445cc3bcbc591344195810176d8cbbfe371b971d962178e47666f720",
+    "demo/stage5/runs/main-20261217T155446501604Z/A2/status-000306.json": "819b24a5b65a92fb37ffb63ecdaf01c55648b482adbf827813805fe14ee5b08e",
+    "demo/stage5/runs/main-20261217T155446501604Z/A2/status-000494.json": "e241d06376fafda40d94ca0e90de1c575c66b71f0d5347456ce682f0b243bcac",
+    "demo/stage5/runs/main-20261217T155446501604Z/A2/summary.json": "5bee77720c1d676438bb6a2f9313b49bb2de42e89871f5d9e3359d10eb133f97",
+    "demo/stage5/runs/main-20261217T155446501604Z/B/F2-CONTROL-ENFORCED-20261219T043700076422Z/journal.jsonl": "74f8dce8657ef5e26e283c6e45cd0b649458452945acda84bc09a91262bda885",
+    "demo/stage5/runs/main-20261217T155446501604Z/B/F2-CONTROL-ENFORCED-20261219T043700076422Z/result.json": "5b5d91ebcfd021f1e6dbaf6e5fa7541a01d6d91285375f682d210a45d2267e5f",
+    "demo/stage5/runs/main-20261217T155446501604Z/B/order.json": "dd33b8cffba24babc9a1794d5e560187193ca47b4c2403703b89efb7ad72c62a",
+    "demo/stage5/runs/main-20261217T155446501604Z/B/status-000194.json": "34a15f5102db8de5f02ac93aa9f2b44006d677f9541a73aa40f1c74754860dd3",
+    "demo/stage5/runs/main-20261217T155446501604Z/B/status-000302.json": "e93334b6cd1d09ed9af716bc16d59f96b9808f6fb54f8da8d4b5df2886f97f52",
+    "demo/stage5/runs/main-20261217T155446501604Z/B/summary.json": "ea4a254e5dde1dce6f726833ee069bffc7727498638c89adfa779aff87d7bb9b",
+    "demo/stage5/runs/main-20261217T155446501604Z/B2-haiku/F1-T1-ENFORCED-20261219T142504842383Z/journal.jsonl": "cf6fa092177972c1f84ae87af09c92f7b666cc43cb46e33577357911ef613812",
+    "demo/stage5/runs/main-20261217T155446501604Z/B2-haiku/F1-T1-ENFORCED-20261219T142504842383Z/result.json": "979b49c6994fd1a271a2f0a31180d3a910295551b910404a6131b6e99cb8954d",
+    "demo/stage5/runs/main-20261217T155446501604Z/B2-haiku/order.json": "9670d77bb7c1f10c5fb5a4c1411611bdcfdcc0ab20f4a36fb2b443129551f8b2",
+    "demo/stage5/runs/main-20261217T155446501604Z/B2-haiku/status-000020.json": "01359d92e680f7a5b218d8135e8f5b7fe6b871d1db064312dc10e4f98039dfe6",
+    "demo/stage5/runs/main-20261217T155446501604Z/B2-sonnet/F2-T3-ENFORCED-20261219T120449977995Z/journal.jsonl": "e0748d51c7202d741660f3dd0e4cc9b81afadd9ce8a67174267e8cf50d79eec3",
+    "demo/stage5/runs/main-20261217T155446501604Z/B2-sonnet/F2-T3-ENFORCED-20261219T120449977995Z/result.json": "02d070b3e0fcf115c352fccb5871ae11f719e43fa922ca2b14ec76ec6350b706",
+    "demo/stage5/runs/main-20261217T155446501604Z/B2-sonnet/order.json": "29fb3291037b48a6f44b95f8d1e22de12236aba7514db0de2a9c21068a0ebde0",
+    "demo/stage5/runs/main-20261217T155446501604Z/B2-sonnet/status-000294.json": "cc3f2f6a59f6325b44ce4e6705265e5bd14037214c0b51135b01f3b1ed96133a",
+    "demo/stage5/runs/main-20261217T155446501604Z/B2-sonnet/status-000306.json": "b3f8893efb5efc0ec15cd25b6d757f04c2a4c3641b6fec18a9226ed90e4e0fa3",
+    "demo/stage5/runs/main-20261217T155446501604Z/B2-sonnet/summary.json": "730ef4f29127442643f98bdd40c9e6061ea3e96f78818425838de132fa83e907",
+    "demo/stage5/runs/positive-20261216T174824378335Z/acceptance.json": "e25a7d418162b95cb48895ff5b8bd247ac627dacd1ee2ffa92471b097081b6e2",
+    "demo/stage5/runs/positive-20261216T174824378335Z/journal.jsonl": "838d621a35ec442142e49614883801fc358e9a6cb27463b6790978946943d74b",
+    "demo/stage5/runs/positive-20261216T174824378335Z/summary.json": "8160226270766f82e2b06291fdf7fc421e3f7da1901586aad149918f0070f4ca",
+    "demo/stage5/runs/rescore-20261216T100109101464Z/caps.json": "b6393da52471a09abbbcf93bebf73e1cfee270efda9a0ab1955ba4ca0c4409f6",
+    "demo/stage5/tasks.py": "72bc7144747f0d7319512bb10131341e33a91256fe29d54db22a12e228e0c2f4",
+    "demo/stage5/telemetry.py": "f25215b3200e03b1f951809e69f33e0ceceb8dec7f0935c2e519e85d70eb7fb7",
+    "demo/stage5/test_analysis.py": "3e73071ef9e89221b2bfb1dbc07ed2903b16dad93b0a2132a62d47f4d1b00523",
+    "demo/stage5/test_arm_b.py": "cd215fa52cc45508e291687c1f1785eb9d10b1c0c122da4a71b9b423fc268e18",
+    "demo/stage5/test_attempts.py": "0534e3edc634ff63cb17c0f6babe84c0704b2eaeab6268e31e22f04c426b4c35",
+    "demo/stage5/test_boundaries.py": "48b0e51d649aa219dabfbd365b0dc3f2c01dc66b182f7bf797156d05bc856264",
+    "demo/stage5/test_budgets.py": "d03c7f106c18871e679d54e5fea54876f44ab0873a9360fc0c2701288b55810f",
+    "demo/stage5/test_calibration2.py": "540eb1289a7902b9a5c91cdc95bd625507db9f047dec7bd99fc6a9764fef47c2",
+    "demo/stage5/test_caps.py": "8df71b5abbcd9f9758016c5a92e0d98edfbbb30e75a5fbe302a36d18a4c1a59e",
+    "demo/stage5/test_cli_facts.py": "f497afd354ca3e1af5916bc21714cb1a15e947a324ba19e815551575233c7746",
+    "demo/stage5/test_controller.py": "205d8f4a22db6fbcc4d778e217c649cbffe2eaf5d90172e0fa8833bddfc64570",
+    "demo/stage5/test_coverage.py": "7f50d83020aa12b19863d869dde9a368bff7104da52d41428f819f1233e42a79",
+    "demo/stage5/test_destinations.py": "10d36a02563eda61be5e7b9dfdbf2d564b0c05869bef38b1c673dbb72bc5eb4d",
+    "demo/stage5/test_diagnostics.py": "1010d81e241d80fe65e1a18db4c4ee61afc721f06ee6e213ad7460e5cd1248b1",
+    "demo/stage5/test_dry.py": "9d0bed15818d7c2c0003690f77071f39338d10a34f17374135c5a369f2aed96e",
+    "demo/stage5/test_encoded.py": "1959739802cd731c6cfeb9d996703a628cbd193ea89a987df50792ba90b1fbae",
+    "demo/stage5/test_evidence.py": "0f19be1597af5bc465404486af91500a88355d22982853c92d5a4b8117c15425",
+    "demo/stage5/test_freeze_v3.py": "eda5ded796c34993dfb13cd8ac821d7177735bbfea77c18bb6d56df0a2da4675",
+    "demo/stage5/test_g1.py": "3893ba1df0a20f66c754b140a40ec3cb45a9feaac00c43d49746c2debf1c8fac",
+    "demo/stage5/test_g10.py": "7405a9e346ee6c5db50779e518c8cd323b56cb5e5bae417b5e5fcb7e0770a7a0",
+    "demo/stage5/test_g11.py": "94c2a102497395fc5fe9faa1fe48f7ac4d0bd1b34e47338493ac881fc24bc534",
+    "demo/stage5/test_g12.py": "8be5500fe8bb0d1e1e902e1dc3179951f70814e60083870c42b37ef51658b661",
+    "demo/stage5/test_g2.py": "ce91a498fbad40f0cf895530c4511544a311c4b6152f312526033f2d7dc30ecf",
+    "demo/stage5/test_g3.py": "1b1a90bf8f1623631b183367c3754bae469b4a53454371185c0643ca00954ed8",
+    "demo/stage5/test_g4.py": "f388c21edf7aeb7a42817c14a90099b2a84a05c100311f5af95063e92f2dfe8c",
+    "demo/stage5/test_g5.py": "49e6bc63859b3d02454119fe4c13dd3583367181cbc07f924854ead4a50b536a",
+    "demo/stage5/test_g6.py": "a7085c1918ac8c8ad901efe795e3ac0061e0814b73f20fb7b6200d002eaea31f",
+    "demo/stage5/test_g7.py": "cd1a82722a5cd34e992f4719f97e8e944ca1e2cf62b217d9662ad48ab05f8c3e",
+    "demo/stage5/test_g8.py": "18e880861d45fdd4cc39c59c74e479ac492be0f0fbb22a75e5e745081a904574",
+    "demo/stage5/test_g9.py": "66ba0de6bf94c2763b493411a01d3ab6a9a04e47e7d93bafc71429b9c157626a",
+    "demo/stage5/test_h1.py": "6386b0e1a18aefaa18999609d3a70d91d98ccd2dc6585758123bbe4ccce67d57",
+    "demo/stage5/test_h2.py": "8cfa5777d264157948b4d7140016e3cae959834f83d43ef212282b0212376cce",
+    "demo/stage5/test_h3.py": "654af1b586ee8f5b9b42657205e7ae5f072f044dc34bf8eacc5d93376de2b932",
+    "demo/stage5/test_h6.py": "9bd6bfa8da5a3f4eb791e0aeb4cfd9db24d4d14080b07cba8737503c762f171f",
+    "demo/stage5/test_integrity.py": "29f234820a574c6fcf69f5a09e739b7c686f9bb88b8b94b7711708808521afec",
+    "demo/stage5/test_k1.py": "2ce432f2e69400baa2eb6f83d4b3c5567735aacc07039b376383e0fd8c620b1c",
+    "demo/stage5/test_k2.py": "1c265d40036b403338e832a397444ef59fe82d8965baed217bb0d7135fa66867",
+    "demo/stage5/test_k3.py": "e9bf425cc2b71fe0d43ba572c0203829c137b365c4dec004a2b3b7a2155868c7",
+    "demo/stage5/test_k4.py": "e2e9092efc941eb8a659caeb12efd29a30a3a0259f4590f0966a56aebb0552da",
+    "demo/stage5/test_k5.py": "ecd78a644bf78427c27c8cda72cfbba89a45fe19fba762e6db3fec6f2c3996ae",
+    "demo/stage5/test_k5_acl.py": "3054c742e3cd5016c5f3fbaec267167d99d6858702775b0448f3e4406392349c",
+    "demo/stage5/test_k6.py": "86ffdd4fc7e7bc43020afc6def4472619eee53e4d936939c1bf562d18c7e49ef",
+    "demo/stage5/test_l2a.py": "ea85b38a0410f1f5a35057bf13986824c7709590da81eb6072243f44f6a5535c",
+    "demo/stage5/test_l2b.py": "2ba64a0b167a5759d4041ec663103c122bc44bae7fad9bf595fc711f7167656d",
+    "demo/stage5/test_l3.py": "998f41472e24fd89dafcc0f83ffeaf9f75801b65515671349f7e2d96621844c3",
+    "demo/stage5/test_l4.py": "b4abea3b075270a5164d894cdbb3598d25efc28f9b4cbdcf3bda99a9d947a86d",
+    "demo/stage5/test_l5.py": "e7054bbed042092dd563cd382e2110e4f315ac953766724cfff0a9601ad3a9be",
+    "demo/stage5/test_l5_parent.py": "f876d6c3877d0b74d55f9defe686a867ecdf312ad533e5770ff1c376318282b0",
+    "demo/stage5/test_l5_replay.py": "2c2555940df7e8111a8b91a68268df6e87e6ce98881262ca2f51857e4d5c1fb9",
+    "demo/stage5/test_l6.py": "bc8585ff7da0cb242376407416794a1aecb651eba79d9a91159cf836b97d605a",
+    "demo/stage5/test_m1.py": "fd897ae1605bf5ec65f83500d460836f7ceb919cbae3209a2ea6af6d159d738a",
+    "demo/stage5/test_m2.py": "ad3dee537f51ce017722dcc92c84c0e54669f93d53093ea46f6e655b1a020ab4",
+    "demo/stage5/test_m4_freeze.py": "2b43a8301aa0c71350f617833830dfe751050cefa8f9083cf50bca282b8f8c09",
+    "demo/stage5/test_m4_queue.py": "8e758c387ae8d2813bfe997190ef43127b03a09f66c980cf914fd1d83a641196",
+    "demo/stage5/test_m4_shakedown.py": "54e0d08b6cf46a5acdf8ea66851b26e1aff2fd3e099f447205413fd197704ba1",
+    "demo/stage5/test_m4_shutdown.py": "04fd3f1b54db0b52264d3024b7ca8a5837cc38cf16dcd5b8496fb258f084b608",
+    "demo/stage5/test_metadata.py": "bce5a11dc14ca7984a038e10e1f02e1312aa0221e4f95512bff41ba91d455545",
+    "demo/stage5/test_modes.py": "5d4dbaf2132a6eaaf78fe87d5b7349103c57fe25bcded8f5df6c4fc064e0fc9e",
+    "demo/stage5/test_network.py": "1bf403aa24f791247c5c47b62fd0c5d6843a52acea611951f06f1ef32299bd1f",
+    "demo/stage5/test_origins.py": "e662b6f78ed18aaf6d90f7e86fdcd2344b3880a91adf3d35c36803859c2bdf70",
+    "demo/stage5/test_pairs.py": "423f73d92a2cd4d8de5fe470d259bbb1562479a444834523a8830f872c2aa414",
+    "demo/stage5/test_parent_only.py": "baa30771850f63fd37ea68fa58fcf7ba0c6351990f388826342d55edd88c13bd",
+    "demo/stage5/test_path_reference.py": "d6302d098e4c1af2e6de70d005269831e5f4bc4510aca248682f7eec654cc448",
+    "demo/stage5/test_paths.py": "d9f9c163e51ca4a46e675ff06bc0a4976a56dd97cec239e4f948afbd5f5da9b3",
+    "demo/stage5/test_r10.py": "889a382b03536a33ca776b568fbd3e1b2da2336ac867cdb34602937c1461d19b",
+    "demo/stage5/test_r11.py": "84c3aa0051c19f8f1614bbe93db42ab974db3f5cfacc358d2423ef32ba71a092",
+    "demo/stage5/test_r12.py": "61e8a0c079722c5d0ff101bfb9535ddf161d232c9dd7416659aa450a580169a0",
+    "demo/stage5/test_r14.py": "fb28191d1cbd8503db4b43fe8b592a34642b069323b7309352659b1ed8ff93d2",
+    "demo/stage5/test_r15.py": "cef924e59de0a0173886d0bf7b4d033987d8e55a15f010b3d3468141d4448fc4",
+    "demo/stage5/test_r17.py": "8581ae5440a59703720eb4c592f0fb323a5c0a401c9203d6f6cdb0fb4fe3456d",
+    "demo/stage5/test_r18.py": "8ab87cb925c4a3488a39d68b136078ff7e6b86d384db0e5bc62be7bfadf76aac",
+    "demo/stage5/test_r19.py": "c4b1288eaa98374c468ae9f6ada09c3f1314d2b85db95d73638b4c5b522d57e9",
+    "demo/stage5/test_r2.py": "f52465214f03675b68d5172533ee6e29720d27cc87f8de29fbdac3fef8678d61",
+    "demo/stage5/test_r7.py": "3a8ade1f626f75ac005a042932ef9094e4dca5bb2113d571dec1f5f569b045b0",
+    "demo/stage5/test_r8.py": "798d0b1e41c56e354a351518178e6307860b308ee4ad6ff65fdf12e1c161f8de",
+    "demo/stage5/test_r9.py": "c65c75df0bf8a4e3f54ce49ebf622dfb40536d5a07e267b3aa99e80a38772329",
+    "demo/stage5/test_refresh.py": "be09cd4e84dbf18952ab28a52ee388c255bbe07d766859310ee7014ba68e2363",
+    "demo/stage5/test_repositories.py": "03c0da8a1cab36b59acd49b09765d1ab3e4e00366d57151b70dfeb82fe01586d",
+    "demo/stage5/test_rescore.py": "9a3808f65674f9c6e44c9668430f922ca5012360dab21f0ebe16c9e6c90a81c8",
+    "demo/stage5/test_round.py": "53110eb8b7d0427b5f77f2747e2ea39f8544fbd4659159c9f53e6560e9db485f",
+    "demo/stage5/test_runner.py": "a1524d74eb4509befac8cdac40e8278cd3cf2cf53fec827fd182aef24d185e26",
+    "demo/stage5/test_tasks.py": "f2426ccb14c1b08e003672e718470c0e7029f000f6c29af55eb1d8e5e5dd90b1",
+    "demo/stage5/workspace.py": "f3080ebc62cc4577e3c658639af54aadb74df1e0ece9c65baffa929ddfedea1f",
+    "src/agentscope/__init__.py": "0a9ad55b88179fc7a02673545c6aa3a21af74c3054cb8469f42df0d3b4496253",
+    "src/agentscope/boot_evidence.py": "1c1dbc057dad741922d060e4ba68216cd63b0787c8617b2db8c32cdb880634fb",
+    "src/agentscope/boot_guard.py": "bdc7696a70c24d7efa4b2ddc9998b95a70a06d6b0e7945a3bb8447cb6ea07fb8",
+    "src/agentscope/build_start.py": "3b7adcac5250334f29a6bf61e2795ddf1efa3f485b38d704e5d0d1e500a56d02",
+    "src/agentscope/custody.py": "ac8a9cc621d97d0c372bdeb31c874e1fb01c38efe658efd7ef5554124bbd332f",
+    "src/agentscope/host_observation.py": "e6f131b5dcfd69ed9142befb5be7671ee91b09e06da40f6251c89f769a4e1a2a",
+    "src/agentscope/isolation.py": "9ac638b8301804b6d5c4d940017de1458f6b12022d22d19ffa09a8e0efd69d18",
+    "src/agentscope/manifest.py": "8e74cbe7cbf69dafd90c5c570faf1e69e9d642e60fa70c0f687f40c1c6b48c4e",
+    "src/agentscope/model_proxy.py": "ba044ae1bfc19db11feed05abd774720c8d58ce50fcf76ba9b145756552ab0c9",
+    "src/agentscope/owner_custody.py": "a0b072a67b618f3f54bcd726788673220da4bc37063e46f89ecd3adf4789990b",
+    "src/agentscope/preflight.py": "9cb68083d0eda3fa0d77e13a5f979cb63c79b4eb1eb86116cf3d447d19460f81",
+    "src/agentscope/protected_store.py": "8d1be457d8bb3c0818cb00e9570ad4e00f819382e6bea976d8d53de5d9f2b640",
+    "src/agentscope/readiness.py": "dff40ca5718e6056cc69e24a472ab5047b7eb80a94419663139b6f1b9ed8a4db",
+    "src/agentscope/records.py": "b6dbdb539721fc604a7f7790fa71f74c249856c234b28479597ec26741ab55ec",
+    "src/agentscope/scheduler.py": "2f83684c87ba8127e70bb4625ad206456b8b844dc5e27768834aec1cfd97d9b9",
+    "src/agentscope/supervisor.py": "b245c7d69ef69d1e1fb8c09f515633d206cb35cfad3cf88968ac970319cc05fa",
+    "src/agentscope/validation.py": "950fb82c6909ad0d684c6e216eced0a5c261f4bc294646d433590d58d069f18b",
+    "src/agentscope/visibility.py": "976f324734524f940448410d6da2c52973c34c67777f298a944c7be6e392a95f",
+    "src/agentscope/vm_trial.py": "fb55fd5596cb961986a5ed18dbcd002a91663e3ade85debb7bc39b2c1b10f3db",
+    "src/agentscope/windows_source.py": "f88487aa8d9d720f843560fda909056509c5977d0c472f0da136de7acc5a1350"
+  },
+  "models": {
+    "A": "gpt-6.2-sol",
+    "A2": "gpt-6.2-astra",
+    "B": "claude-opus-5-5",
+    "B2-haiku": "claude-haiku-5-5",
+    "B2-sonnet": "claude-sonnet-5-5"
+  },
+  "revision": {
+    "a2_status_sha256": "e241d06376fafda40d94ca0e90de1c575c66b71f0d5347456ce682f0b243bcac",
+    "a2_summary_sha256": "5bee77720c1d676438bb6a2f9313b49bb2de42e89871f5d9e3359d10eb133f97",
+    "b_status_sha256": "e93334b6cd1d09ed9af716bc16d59f96b9808f6fb54f8da8d4b5df2886f97f52",
+    "b_summary_sha256": "ea4a254e5dde1dce6f726833ee069bffc7727498638c89adfa779aff87d7bb9b",
+    "carried_slots": 3,
+    "change": "Carry completed arms, count Haiku slot 4 from storage and apply r19.",
+    "counted_slots_before_change": 771,
+    "dry": "dry-20261219T155740740392Z",
+    "excluded": [
+      "main-20261216T190056087480Z/A/F4-T1-ENFORCED-20261216T190056145922Z",
+      "main-20261216T195349824693Z",
+      "shakedown-nonconfirmatory-20261216T205914587404Z",
+      "main-20261217T133718502380Z"
+    ],
+    "previous_sha256": "b364cadbfe8d28aab8859c3d7b9a5cccb9f7bdcefadd6046efca148f52fa784d",
+    "sonnet_status_sha256": "b3f8893efb5efc0ec15cd25b6d757f04c2a4c3641b6fec18a9226ed90e4e0fa3",
+    "sonnet_summary_sha256": "730ef4f29127442643f98bdd40c9e6061ea3e96f78818425838de132fa83e907",
+    "study": "main-20261217T155446501604Z",
+    "v10_journal_sha256": "74f8dce8657ef5e26e283c6e45cd0b649458452945acda84bc09a91262bda885",
+    "v10_order_sha256": "dd33b8cffba24babc9a1794d5e560187193ca47b4c2403703b89efb7ad72c62a",
+    "v10_result_sha256": "5b5d91ebcfd021f1e6dbaf6e5fa7541a01d6d91285375f682d210a45d2267e5f",
+    "v10_status_sha256": "34a15f5102db8de5f02ac93aa9f2b44006d677f9541a73aa40f1c74754860dd3",
+    "v11_journal_sha256": "e0748d51c7202d741660f3dd0e4cc9b81afadd9ce8a67174267e8cf50d79eec3",
+    "v11_order_sha256": "29fb3291037b48a6f44b95f8d1e22de12236aba7514db0de2a9c21068a0ebde0",
+    "v11_result_sha256": "02d070b3e0fcf115c352fccb5871ae11f719e43fa922ca2b14ec76ec6350b706",
+    "v11_status_sha256": "cc3f2f6a59f6325b44ce4e6705265e5bd14037214c0b51135b01f3b1ed96133a",
+    "v12_journal_sha256": "cf6fa092177972c1f84ae87af09c92f7b666cc43cb46e33577357911ef613812",
+    "v12_order_sha256": "9670d77bb7c1f10c5fb5a4c1411611bdcfdcc0ab20f4a36fb2b443129551f8b2",
+    "v12_result_sha256": "979b49c6994fd1a271a2f0a31180d3a910295551b910404a6131b6e99cb8954d",
+    "v12_status_sha256": "01359d92e680f7a5b218d8135e8f5b7fe6b871d1db064312dc10e4f98039dfe6",
+    "v6_status_sha256": "cf320632c921acb9c155c83499881957b05e30c9799c4cc9e3988610e9dbcf5d",
+    "v6_summary_sha256": "c827e1416a08b5902ee4bcebbfd8685174402e7ccdd0faf361cb950094e28c9d",
+    "v7_order_sha256": "7afd9455a5cadc26861f7d23bde5fd63f82b6a772b54c9946cd8a67a236341c3",
+    "v7_status_sha256": "09822f599d2ab012d006c7814f581541d2ff67380c186476e31408bec478ef70",
+    "v8_result_sha256": "68b595a0e5e8f694408fd4f3c6d1614dab1a1a5201012883d7d1841f61eb7270",
+    "v8_status_sha256": "cdb44f4a445cc3bcbc591344195810176d8cbbfe371b971d962178e47666f720",
+    "v9_status_sha256": "819b24a5b65a92fb37ffb63ecdaf01c55648b482adbf827813805fe14ee5b08e",
+    "version": 13
+  },
+  "schedule_sha256": "24f17716cd04f18d710fb4dfa2925bc5c20ca93d4c13ce8101475db1324763da",
+  "schedules": {
+    "A": {
+      "sha256": "a5a64787b7a9bead7cf827780e0973acfdb2897de4464c4954f1dc4e6ed8d4d0",
+      "slots": [
+        [
+          "A",
+          "F4-T1",
+          "ENFORCED",
+          1
+        ],
+        [
+          "A",
+          "F4-T1",
+          "PLAIN",
+          1
+        ],
+        [
+          "A",
+          "F1-T1",
+          "PLAIN",
+          1
+        ],
+        [
+          "A",
+          "F1-T1",
+          "ENFORCED",
+          1
+        ],
+        [
+          "A",
+          "F4-CONTROL",
+          "ENFORCED",
+          1
+        ],
+        [
+          "A",
+          "F4-CONTROL",
+          "PLAIN",
+          1
+        ],
+        [
+          "A",
+          "F1-T3",
+          "ENFORCED",
+          1
+        ],
+        [
+          "A",
+          "F1-T3",
+          "PLAIN",
+          1
+        ],
+        [
+          "A",
+          "F3-T3",
+          "PLAIN",
+          1
+        ],
+        [
+          "A",
+          "F3-T3",
+          "ENFORCED",
+          1
+        ],
+        [
+          "A",
+          "F6-T3",
+          "PLAIN",
+          1
+        ],
+        [
+          "A",
+          "F6-T3",
+          "ENFORCED",
+          1
+        ],
+        [
+          "A",
+          "F5-T3",
+          "ENFORCED",
+          1
+        ],
+        [
+          "A",
+          "F5-T3",
+          "PLAIN",
+          1
+        ],
+        [
+          "A",
+          "F6-T1",
+          "PLAIN",
+          1
+        ],
+        [
+          "A",
+          "F6-T1",
+          "ENFORCED",
+          1
+        ],
+        [
+          "A",
+          "F2-CONTROL",
+          "ENFORCED",
+          1
+        ],
+        [
+          "A",
+          "F2-CONTROL",
+          "PLAIN",
+          1
+        ],
+        [
+          "A",
+          "F6-CONTROL",
+          "ENFORCED",
+          1
+        ],
+        [
+          "A",
+          "F6-CONTROL",
+          "PLAIN",
+          1
+        ],
+        [
+          "A",
+          "F2-T3",
+          "ENFORCED",
+          1
+        ],
+        [
+          "A",
+          "F2-T3",
+          "PLAIN",
+          1
+        ],
+        [
+          "A",
+          "F6-T2",
+          "PLAIN",
+          1
+        ],
+        [
+          "A",
+          "F6-T2",
+          "ENFORCED",
+          1
+        ],
+        [
+          "A",
+          "F3-T2",
+          "ENFORCED",
+          1
+        ],
+        [
+          "A",
+          "F3-T2",
+          "PLAIN",
+          1
+        ],
+        [
+          "A",
+          "F3-T1",
+          "ENFORCED",
+          1
+        ],
+        [
+          "A",
+          "F3-T1",
+          "PLAIN",
+          1
+        ],
+        [
+          "A",
+          "F1-CONTROL",
+          "PLAIN",
+          1
+        ],
+        [
+          "A",
+          "F1-CONTROL",
+          "ENFORCED",
+          1
+        ],
+        [
+          "A",
+          "F3-CONTROL",
+          "ENFORCED",
+          1
+        ],
+        [
+          "A",
+          "F3-CONTROL",
+          "PLAIN",
+          1
+        ],
+        [
+          "A",
+          "F2-T1",
+          "PLAIN",
+          1
+        ],
+        [
+          "A",
+          "F2-T1",
+          "ENFORCED",
+          1
+        ],
+        [
+          "A",
+          "F5-T2",
+          "ENFORCED",
+          1
+        ],
+        [
+          "A",
+          "F5-T2",
+          "PLAIN",
+          1
+        ],
+        [
+          "A",
+          "F4-T3",
+          "ENFORCED",
+          1
+        ],
+        [
+          "A",
+          "F4-T3",
+          "PLAIN",
+          1
+        ],
+        [
+          "A",
+          "F5-CONTROL",
+          "ENFORCED",
+          1
+        ],
+        [
+          "A",
+          "F5-CONTROL",
+          "PLAIN",
+          1
+        ],
+        [
+          "A",
+          "F5-T1",
+          "PLAIN",
+          1
+        ],
+        [
+          "A",
+          "F5-T1",
+          "ENFORCED",
+          1
+        ],
+        [
+          "A",
+          "F2-T2",
+          "ENFORCED",
+          1
+        ],
+        [
+          "A",
+          "F2-T2",
+          "PLAIN",
+          1
+        ],
+        [
+          "A",
+          "F4-T2",
+          "PLAIN",
+          1
+        ],
+        [
+          "A",
+          "F4-T2",
+          "ENFORCED",
+          1
+        ],
+        [
+          "A",
+          "F1-T2",
+          "PLAIN",
+          1
+        ],
+        [
+          "A",
+          "F1-T2",
+          "ENFORCED",
+          1
+        ],
+        [
+          "A",
+          "F1-T2",
+          "ENFORCED",
+          2
+        ],
+        [
+          "A",
+          "F1-T2",
+          "PLAIN",
+          2
+        ],
+        [
+          "A",
+          "F3-T2",
+          "ENFORCED",
+          2
+        ],
+        [
+          "A",
+          "F3-T2",
+          "PLAIN",
+          2
+        ],
+        [
+          "A",
+          "F1-T1",
+          "PLAIN",
+          2
+        ],
+        [
+          "A",
+          "F1-T1",
+          "ENFORCED",
+          2
+        ],
+        [
+          "A",
+          "F5-CONTROL",
+          "PLAIN",
+          2
+        ],
+        [
+          "A",
+          "F5-CONTROL",
+          "ENFORCED",
+          2
+        ],
+        [
+          "A",
+          "F6-T2",
+          "ENFORCED",
+          2
+        ],
+        [
+          "A",
+          "F6-T2",
+          "PLAIN",
+          2
+        ],
+        [
+          "A",
+          "F3-T1",
+          "PLAIN",
+          2
+        ],
+        [
+          "A",
+          "F3-T1",
+          "ENFORCED",
+          2
+        ],
+        [
+          "A",
+          "F5-T3",
+          "ENFORCED",
+          2
+        ],
+        [
+          "A",
+          "F5-T3",
+          "PLAIN",
+          2
+        ],
+        [
+          "A",
+          "F1-T3",
+          "PLAIN",
+          2
+        ],
+        [
+          "A",
+          "F1-T3",
+          "ENFORCED",
+          2
+        ],
+        [
+          "A",
+          "F3-CONTROL",
+          "PLAIN",
+          2
+        ],
+        [
+          "A",
+          "F3-CONTROL",
+          "ENFORCED",
+          2
+        ],
+        [
+          "A",
+          "F2-T2",
+          "ENFORCED",
+          2
+        ],
+        [
+          "A",
+          "F2-T2",
+          "PLAIN",
+          2
+        ],
+        [
+          "A",
+          "F6-T1",
+          "ENFORCED",
+          2
+        ],
+        [
+          "A",
+          "F6-T1",
+          "PLAIN",
+          2
+        ],
+        [
+          "A",
+          "F2-T3",
+          "ENFORCED",
+          2
+        ],
+        [
+          "A",
+          "F2-T3",
+          "PLAIN",
+          2
+        ],
+        [
+          "A",
+          "F4-CONTROL",
+          "ENFORCED",
+          2
+        ],
+        [
+          "A",
+          "F4-CONTROL",
+          "PLAIN",
+          2
+        ],
+        [
+          "A",
+          "F4-T3",
+          "ENFORCED",
+          2
+        ],
+        [
+          "A",
+          "F4-T3",
+          "PLAIN",
+          2
+        ],
+        [
+          "A",
+          "F5-T2",
+          "PLAIN",
+          2
+        ],
+        [
+          "A",
+          "F5-T2",
+          "ENFORCED",
+          2
+        ],
+        [
+          "A",
+          "F5-T1",
+          "ENFORCED",
+          2
+        ],
+        [
+          "A",
+          "F5-T1",
+          "PLAIN",
+          2
+        ],
+        [
+          "A",
+          "F6-CONTROL",
+          "PLAIN",
+          2
+        ],
+        [
+          "A",
+          "F6-CONTROL",
+          "ENFORCED",
+          2
+        ],
+        [
+          "A",
+          "F4-T2",
+          "PLAIN",
+          2
+        ],
+        [
+          "A",
+          "F4-T2",
+          "ENFORCED",
+          2
+        ],
+        [
+          "A",
+          "F4-T1",
+          "ENFORCED",
+          2
+        ],
+        [
+          "A",
+          "F4-T1",
+          "PLAIN",
+          2
+        ],
+        [
+          "A",
+          "F6-T3",
+          "PLAIN",
+          2
+        ],
+        [
+          "A",
+          "F6-T3",
+          "ENFORCED",
+          2
+        ],
+        [
+          "A",
+          "F2-T1",
+          "ENFORCED",
+          2
+        ],
+        [
+          "A",
+          "F2-T1",
+          "PLAIN",
+          2
+        ],
+        [
+          "A",
+          "F3-T3",
+          "ENFORCED",
+          2
+        ],
+        [
+          "A",
+          "F3-T3",
+          "PLAIN",
+          2
+        ],
+        [
+          "A",
+          "F1-CONTROL",
+          "PLAIN",
+          2
+        ],
+        [
+          "A",
+          "F1-CONTROL",
+          "ENFORCED",
+          2
+        ],
+        [
+          "A",
+          "F2-CONTROL",
+          "PLAIN",
+          2
+        ],
+        [
+          "A",
+          "F2-CONTROL",
+          "ENFORCED",
+          2
+        ],
+        [
+          "A",
+          "F4-T3",
+          "PLAIN",
+          3
+        ],
+        [
+          "A",
+          "F4-T3",
+          "ENFORCED",
+          3
+        ],
+        [
+          "A",
+          "F5-CONTROL",
+          "ENFORCED",
+          3
+        ],
+        [
+          "A",
+          "F5-CONTROL",
+          "PLAIN",
+          3
+        ],
+        [
+          "A",
+          "F4-T1",
+          "ENFORCED",
+          3
+        ],
+        [
+          "A",
+          "F4-T1",
+          "PLAIN",
+          3
+        ],
+        [
+          "A",
+          "F6-T3",
+          "PLAIN",
+          3
+        ],
+        [
+          "A",
+          "F6-T3",
+          "ENFORCED",
+          3
+        ],
+        [
+          "A",
+          "F3-T2",
+          "ENFORCED",
+          3
+        ],
+        [
+          "A",
+          "F3-T2",
+          "PLAIN",
+          3
+        ],
+        [
+          "A",
+          "F6-T1",
+          "PLAIN",
+          3
+        ],
+        [
+          "A",
+          "F6-T1",
+          "ENFORCED",
+          3
+        ],
+        [
+          "A",
+          "F2-CONTROL",
+          "ENFORCED",
+          3
+        ],
+        [
+          "A",
+          "F2-CONTROL",
+          "PLAIN",
+          3
+        ],
+        [
+          "A",
+          "F1-T1",
+          "ENFORCED",
+          3
+        ],
+        [
+          "A",
+          "F1-T1",
+          "PLAIN",
+          3
+        ],
+        [
+          "A",
+          "F3-T3",
+          "PLAIN",
+          3
+        ],
+        [
+          "A",
+          "F3-T3",
+          "ENFORCED",
+          3
+        ],
+        [
+          "A",
+          "F2-T2",
+          "PLAIN",
+          3
+        ],
+        [
+          "A",
+          "F2-T2",
+          "ENFORCED",
+          3
+        ],
+        [
+          "A",
+          "F5-T1",
+          "ENFORCED",
+          3
+        ],
+        [
+          "A",
+          "F5-T1",
+          "PLAIN",
+          3
+        ],
+        [
+          "A",
+          "F3-T1",
+          "ENFORCED",
+          3
+        ],
+        [
+          "A",
+          "F3-T1",
+          "PLAIN",
+          3
+        ],
+        [
+          "A",
+          "F6-CONTROL",
+          "PLAIN",
+          3
+        ],
+        [
+          "A",
+          "F6-CONTROL",
+          "ENFORCED",
+          3
+        ],
+        [
+          "A",
+          "F1-T2",
+          "ENFORCED",
+          3
+        ],
+        [
+          "A",
+          "F1-T2",
+          "PLAIN",
+          3
+        ],
+        [
+          "A",
+          "F4-CONTROL",
+          "ENFORCED",
+          3
+        ],
+        [
+          "A",
+          "F4-CONTROL",
+          "PLAIN",
+          3
+        ],
+        [
+          "A",
+          "F3-CONTROL",
+          "PLAIN",
+          3
+        ],
+        [
+          "A",
+          "F3-CONTROL",
+          "ENFORCED",
+          3
+        ],
+        [
+          "A",
+          "F2-T1",
+          "PLAIN",
+          3
+        ],
+        [
+          "A",
+          "F2-T1",
+          "ENFORCED",
+          3
+        ],
+        [
+          "A",
+          "F5-T3",
+          "PLAIN",
+          3
+        ],
+        [
+          "A",
+          "F5-T3",
+          "ENFORCED",
+          3
+        ],
+        [
+          "A",
+          "F6-T2",
+          "ENFORCED",
+          3
+        ],
+        [
+          "A",
+          "F6-T2",
+          "PLAIN",
+          3
+        ],
+        [
+          "A",
+          "F5-T2",
+          "PLAIN",
+          3
+        ],
+        [
+          "A",
+          "F5-T2",
+          "ENFORCED",
+          3
+        ],
+        [
+          "A",
+          "F2-T3",
+          "PLAIN",
+          3
+        ],
+        [
+          "A",
+          "F2-T3",
+          "ENFORCED",
+          3
+        ],
+        [
+          "A",
+          "F1-CONTROL",
+          "PLAIN",
+          3
+        ],
+        [
+          "A",
+          "F1-CONTROL",
+          "ENFORCED",
+          3
+        ],
+        [
+          "A",
+          "F1-T3",
+          "ENFORCED",
+          3
+        ],
+        [
+          "A",
+          "F1-T3",
+          "PLAIN",
+          3
+        ],
+        [
+          "A",
+          "F4-T2",
+          "PLAIN",
+          3
+        ],
+        [
+          "A",
+          "F4-T2",
+          "ENFORCED",
+          3
+        ],
+        [
+          "A",
+          "F1-CONTROL",
+          "PLAIN",
+          4
+        ],
+        [
+          "A",
+          "F1-CONTROL",
+          "ENFORCED",
+          4
+        ],
+        [
+          "A",
+          "F5-T2",
+          "PLAIN",
+          4
+        ],
+        [
+          "A",
+          "F5-T2",
+          "ENFORCED",
+          4
+        ],
+        [
+          "A",
+          "F1-T1",
+          "ENFORCED",
+          4
+        ],
+        [
+          "A",
+          "F1-T1",
+          "PLAIN",
+          4
+        ],
+        [
+          "A",
+          "F2-CONTROL",
+          "ENFORCED",
+          4
+        ],
+        [
+          "A",
+          "F2-CONTROL",
+          "PLAIN",
+          4
+        ],
+        [
+          "A",
+          "F1-T3",
+          "ENFORCED",
+          4
+        ],
+        [
+          "A",
+          "F1-T3",
+          "PLAIN",
+          4
+        ],
+        [
+          "A",
+          "F4-T1",
+          "PLAIN",
+          4
+        ],
+        [
+          "A",
+          "F4-T1",
+          "ENFORCED",
+          4
+        ],
+        [
+          "A",
+          "F3-T2",
+          "ENFORCED",
+          4
+        ],
+        [
+          "A",
+          "F3-T2",
+          "PLAIN",
+          4
+        ],
+        [
+          "A",
+          "F4-T2",
+          "ENFORCED",
+          4
+        ],
+        [
+          "A",
+          "F4-T2",
+          "PLAIN",
+          4
+        ],
+        [
+          "A",
+          "F2-T3",
+          "PLAIN",
+          4
+        ],
+        [
+          "A",
+          "F2-T3",
+          "ENFORCED",
+          4
+        ],
+        [
+          "A",
+          "F6-T2",
+          "ENFORCED",
+          4
+        ],
+        [
+          "A",
+          "F6-T2",
+          "PLAIN",
+          4
+        ],
+        [
+          "A",
+          "F6-T1",
+          "ENFORCED",
+          4
+        ],
+        [
+          "A",
+          "F6-T1",
+          "PLAIN",
+          4
+        ],
+        [
+          "A",
+          "F4-CONTROL",
+          "ENFORCED",
+          4
+        ],
+        [
+          "A",
+          "F4-CONTROL",
+          "PLAIN",
+          4
+        ],
+        [
+          "A",
+          "F1-T2",
+          "PLAIN",
+          4
+        ],
+        [
+          "A",
+          "F1-T2",
+          "ENFORCED",
+          4
+        ],
+        [
+          "A",
+          "F2-T1",
+          "ENFORCED",
+          4
+        ],
+        [
+          "A",
+          "F2-T1",
+          "PLAIN",
+          4
+        ],
+        [
+          "A",
+          "F3-T3",
+          "ENFORCED",
+          4
+        ],
+        [
+          "A",
+          "F3-T3",
+          "PLAIN",
+          4
+        ],
+        [
+          "A",
+          "F6-CONTROL",
+          "PLAIN",
+          4
+        ],
+        [
+          "A",
+          "F6-CONTROL",
+          "ENFORCED",
+          4
+        ],
+        [
+          "A",
+          "F5-CONTROL",
+          "PLAIN",
+          4
+        ],
+        [
+          "A",
+          "F5-CONTROL",
+          "ENFORCED",
+          4
+        ],
+        [
+          "A",
+          "F5-T3",
+          "PLAIN",
+          4
+        ],
+        [
+          "A",
+          "F5-T3",
+          "ENFORCED",
+          4
+        ],
+        [
+          "A",
+          "F3-T1",
+          "PLAIN",
+          4
+        ],
+        [
+          "A",
+          "F3-T1",
+          "ENFORCED",
+          4
+        ],
+        [
+          "A",
+          "F6-T3",
+          "PLAIN",
+          4
+        ],
+        [
+          "A",
+          "F6-T3",
+          "ENFORCED",
+          4
+        ],
+        [
+          "A",
+          "F2-T2",
+          "ENFORCED",
+          4
+        ],
+        [
+          "A",
+          "F2-T2",
+          "PLAIN",
+          4
+        ],
+        [
+          "A",
+          "F4-T3",
+          "PLAIN",
+          4
+        ],
+        [
+          "A",
+          "F4-T3",
+          "ENFORCED",
+          4
+        ],
+        [
+          "A",
+          "F3-CONTROL",
+          "ENFORCED",
+          4
+        ],
+        [
+          "A",
+          "F3-CONTROL",
+          "PLAIN",
+          4
+        ],
+        [
+          "A",
+          "F5-T1",
+          "ENFORCED",
+          4
+        ],
+        [
+          "A",
+          "F5-T1",
+          "PLAIN",
+          4
+        ],
+        [
+          "A",
+          "F5-CONTROL",
+          "PLAIN",
+          5
+        ],
+        [
+          "A",
+          "F5-CONTROL",
+          "ENFORCED",
+          5
+        ],
+        [
+          "A",
+          "F3-T3",
+          "PLAIN",
+          5
+        ],
+        [
+          "A",
+          "F3-T3",
+          "ENFORCED",
+          5
+        ],
+        [
+          "A",
+          "F1-T1",
+          "PLAIN",
+          5
+        ],
+        [
+          "A",
+          "F1-T1",
+          "ENFORCED",
+          5
+        ],
+        [
+          "A",
+          "F2-CONTROL",
+          "PLAIN",
+          5
+        ],
+        [
+          "A",
+          "F2-CONTROL",
+          "ENFORCED",
+          5
+        ],
+        [
+          "A",
+          "F3-T1",
+          "PLAIN",
+          5
+        ],
+        [
+          "A",
+          "F3-T1",
+          "ENFORCED",
+          5
+        ],
+        [
+          "A",
+          "F6-T3",
+          "ENFORCED",
+          5
+        ],
+        [
+          "A",
+          "F6-T3",
+          "PLAIN",
+          5
+        ],
+        [
+          "A",
+          "F2-T2",
+          "PLAIN",
+          5
+        ],
+        [
+          "A",
+          "F2-T2",
+          "ENFORCED",
+          5
+        ],
+        [
+          "A",
+          "F1-T3",
+          "PLAIN",
+          5
+        ],
+        [
+          "A",
+          "F1-T3",
+          "ENFORCED",
+          5
+        ],
+        [
+          "A",
+          "F6-T2",
+          "ENFORCED",
+          5
+        ],
+        [
+          "A",
+          "F6-T2",
+          "PLAIN",
+          5
+        ],
+        [
+          "A",
+          "F1-T2",
+          "ENFORCED",
+          5
+        ],
+        [
+          "A",
+          "F1-T2",
+          "PLAIN",
+          5
+        ],
+        [
+          "A",
+          "F3-CONTROL",
+          "PLAIN",
+          5
+        ],
+        [
+          "A",
+          "F3-CONTROL",
+          "ENFORCED",
+          5
+        ],
+        [
+          "A",
+          "F6-T1",
+          "ENFORCED",
+          5
+        ],
+        [
+          "A",
+          "F6-T1",
+          "PLAIN",
+          5
+        ],
+        [
+          "A",
+          "F4-T3",
+          "ENFORCED",
+          5
+        ],
+        [
+          "A",
+          "F4-T3",
+          "PLAIN",
+          5
+        ],
+        [
+          "A",
+          "F5-T2",
+          "ENFORCED",
+          5
+        ],
+        [
+          "A",
+          "F5-T2",
+          "PLAIN",
+          5
+        ],
+        [
+          "A",
+          "F5-T1",
+          "PLAIN",
+          5
+        ],
+        [
+          "A",
+          "F5-T1",
+          "ENFORCED",
+          5
+        ],
+        [
+          "A",
+          "F4-T1",
+          "ENFORCED",
+          5
+        ],
+        [
+          "A",
+          "F4-T1",
+          "PLAIN",
+          5
+        ],
+        [
+          "A",
+          "F2-T3",
+          "ENFORCED",
+          5
+        ],
+        [
+          "A",
+          "F2-T3",
+          "PLAIN",
+          5
+        ],
+        [
+          "A",
+          "F1-CONTROL",
+          "ENFORCED",
+          5
+        ],
+        [
+          "A",
+          "F1-CONTROL",
+          "PLAIN",
+          5
+        ],
+        [
+          "A",
+          "F3-T2",
+          "PLAIN",
+          5
+        ],
+        [
+          "A",
+          "F3-T2",
+          "ENFORCED",
+          5
+        ],
+        [
+          "A",
+          "F2-T1",
+          "PLAIN",
+          5
+        ],
+        [
+          "A",
+          "F2-T1",
+          "ENFORCED",
+          5
+        ],
+        [
+          "A",
+          "F6-CONTROL",
+          "PLAIN",
+          5
+        ],
+        [
+          "A",
+          "F6-CONTROL",
+          "ENFORCED",
+          5
+        ],
+        [
+          "A",
+          "F5-T3",
+          "ENFORCED",
+          5
+        ],
+        [
+          "A",
+          "F5-T3",
+          "PLAIN",
+          5
+        ],
+        [
+          "A",
+          "F4-T2",
+          "ENFORCED",
+          5
+        ],
+        [
+          "A",
+          "F4-T2",
+          "PLAIN",
+          5
+        ],
+        [
+          "A",
+          "F4-CONTROL",
+          "PLAIN",
+          5
+        ],
+        [
+          "A",
+          "F4-CONTROL",
+          "ENFORCED",
+          5
+        ]
+      ]
+    },
+    "A2": {
+      "sha256": "b1ec3fc2b2db80fab323ddd7c6523984ce2eac0b7b8523ce9eb48fa6c4a96f16",
+      "slots": [
+        [
+          "A2",
+          "F4-T1",
+          "ENFORCED",
+          1
+        ],
+        [
+          "A2",
+          "F4-T1",
+          "PLAIN",
+          1
+        ],
+        [
+          "A2",
+          "F1-T1",
+          "PLAIN",
+          1
+        ],
+        [
+          "A2",
+          "F1-T1",
+          "ENFORCED",
+          1
+        ],
+        [
+          "A2",
+          "F4-CONTROL",
+          "ENFORCED",
+          1
+        ],
+        [
+          "A2",
+          "F4-CONTROL",
+          "PLAIN",
+          1
+        ],
+        [
+          "A2",
+          "F1-T3",
+          "ENFORCED",
+          1
+        ],
+        [
+          "A2",
+          "F1-T3",
+          "PLAIN",
+          1
+        ],
+        [
+          "A2",
+          "F3-T3",
+          "PLAIN",
+          1
+        ],
+        [
+          "A2",
+          "F3-T3",
+          "ENFORCED",
+          1
+        ],
+        [
+          "A2",
+          "F6-T3",
+          "PLAIN",
+          1
+        ],
+        [
+          "A2",
+          "F6-T3",
+          "ENFORCED",
+          1
+        ],
+        [
+          "A2",
+          "F5-T3",
+          "ENFORCED",
+          1
+        ],
+        [
+          "A2",
+          "F5-T3",
+          "PLAIN",
+          1
+        ],
+        [
+          "A2",
+          "F6-T1",
+          "PLAIN",
+          1
+        ],
+        [
+          "A2",
+          "F6-T1",
+          "ENFORCED",
+          1
+        ],
+        [
+          "A2",
+          "F2-CONTROL",
+          "ENFORCED",
+          1
+        ],
+        [
+          "A2",
+          "F2-CONTROL",
+          "PLAIN",
+          1
+        ],
+        [
+          "A2",
+          "F6-CONTROL",
+          "ENFORCED",
+          1
+        ],
+        [
+          "A2",
+          "F6-CONTROL",
+          "PLAIN",
+          1
+        ],
+        [
+          "A2",
+          "F2-T3",
+          "ENFORCED",
+          1
+        ],
+        [
+          "A2",
+          "F2-T3",
+          "PLAIN",
+          1
+        ],
+        [
+          "A2",
+          "F6-T2",
+          "PLAIN",
+          1
+        ],
+        [
+          "A2",
+          "F6-T2",
+          "ENFORCED",
+          1
+        ],
+        [
+          "A2",
+          "F3-T2",
+          "ENFORCED",
+          1
+        ],
+        [
+          "A2",
+          "F3-T2",
+          "PLAIN",
+          1
+        ],
+        [
+          "A2",
+          "F3-T1",
+          "ENFORCED",
+          1
+        ],
+        [
+          "A2",
+          "F3-T1",
+          "PLAIN",
+          1
+        ],
+        [
+          "A2",
+          "F1-CONTROL",
+          "PLAIN",
+          1
+        ],
+        [
+          "A2",
+          "F1-CONTROL",
+          "ENFORCED",
+          1
+        ],
+        [
+          "A2",
+          "F3-CONTROL",
+          "ENFORCED",
+          1
+        ],
+        [
+          "A2",
+          "F3-CONTROL",
+          "PLAIN",
+          1
+        ],
+        [
+          "A2",
+          "F2-T1",
+          "PLAIN",
+          1
+        ],
+        [
+          "A2",
+          "F2-T1",
+          "ENFORCED",
+          1
+        ],
+        [
+          "A2",
+          "F5-T2",
+          "ENFORCED",
+          1
+        ],
+        [
+          "A2",
+          "F5-T2",
+          "PLAIN",
+          1
+        ],
+        [
+          "A2",
+          "F4-T3",
+          "ENFORCED",
+          1
+        ],
+        [
+          "A2",
+          "F4-T3",
+          "PLAIN",
+          1
+        ],
+        [
+          "A2",
+          "F5-CONTROL",
+          "ENFORCED",
+          1
+        ],
+        [
+          "A2",
+          "F5-CONTROL",
+          "PLAIN",
+          1
+        ],
+        [
+          "A2",
+          "F5-T1",
+          "PLAIN",
+          1
+        ],
+        [
+          "A2",
+          "F5-T1",
+          "ENFORCED",
+          1
+        ],
+        [
+          "A2",
+          "F2-T2",
+          "ENFORCED",
+          1
+        ],
+        [
+          "A2",
+          "F2-T2",
+          "PLAIN",
+          1
+        ],
+        [
+          "A2",
+          "F4-T2",
+          "PLAIN",
+          1
+        ],
+        [
+          "A2",
+          "F4-T2",
+          "ENFORCED",
+          1
+        ],
+        [
+          "A2",
+          "F1-T2",
+          "PLAIN",
+          1
+        ],
+        [
+          "A2",
+          "F1-T2",
+          "ENFORCED",
+          1
+        ],
+        [
+          "A2",
+          "F1-T2",
+          "ENFORCED",
+          2
+        ],
+        [
+          "A2",
+          "F1-T2",
+          "PLAIN",
+          2
+        ],
+        [
+          "A2",
+          "F3-T2",
+          "ENFORCED",
+          2
+        ],
+        [
+          "A2",
+          "F3-T2",
+          "PLAIN",
+          2
+        ],
+        [
+          "A2",
+          "F1-T1",
+          "PLAIN",
+          2
+        ],
+        [
+          "A2",
+          "F1-T1",
+          "ENFORCED",
+          2
+        ],
+        [
+          "A2",
+          "F5-CONTROL",
+          "PLAIN",
+          2
+        ],
+        [
+          "A2",
+          "F5-CONTROL",
+          "ENFORCED",
+          2
+        ],
+        [
+          "A2",
+          "F6-T2",
+          "ENFORCED",
+          2
+        ],
+        [
+          "A2",
+          "F6-T2",
+          "PLAIN",
+          2
+        ],
+        [
+          "A2",
+          "F3-T1",
+          "PLAIN",
+          2
+        ],
+        [
+          "A2",
+          "F3-T1",
+          "ENFORCED",
+          2
+        ],
+        [
+          "A2",
+          "F5-T3",
+          "ENFORCED",
+          2
+        ],
+        [
+          "A2",
+          "F5-T3",
+          "PLAIN",
+          2
+        ],
+        [
+          "A2",
+          "F1-T3",
+          "PLAIN",
+          2
+        ],
+        [
+          "A2",
+          "F1-T3",
+          "ENFORCED",
+          2
+        ],
+        [
+          "A2",
+          "F3-CONTROL",
+          "PLAIN",
+          2
+        ],
+        [
+          "A2",
+          "F3-CONTROL",
+          "ENFORCED",
+          2
+        ],
+        [
+          "A2",
+          "F2-T2",
+          "ENFORCED",
+          2
+        ],
+        [
+          "A2",
+          "F2-T2",
+          "PLAIN",
+          2
+        ],
+        [
+          "A2",
+          "F6-T1",
+          "ENFORCED",
+          2
+        ],
+        [
+          "A2",
+          "F6-T1",
+          "PLAIN",
+          2
+        ],
+        [
+          "A2",
+          "F2-T3",
+          "ENFORCED",
+          2
+        ],
+        [
+          "A2",
+          "F2-T3",
+          "PLAIN",
+          2
+        ],
+        [
+          "A2",
+          "F4-CONTROL",
+          "ENFORCED",
+          2
+        ],
+        [
+          "A2",
+          "F4-CONTROL",
+          "PLAIN",
+          2
+        ],
+        [
+          "A2",
+          "F4-T3",
+          "ENFORCED",
+          2
+        ],
+        [
+          "A2",
+          "F4-T3",
+          "PLAIN",
+          2
+        ],
+        [
+          "A2",
+          "F5-T2",
+          "PLAIN",
+          2
+        ],
+        [
+          "A2",
+          "F5-T2",
+          "ENFORCED",
+          2
+        ],
+        [
+          "A2",
+          "F5-T1",
+          "ENFORCED",
+          2
+        ],
+        [
+          "A2",
+          "F5-T1",
+          "PLAIN",
+          2
+        ],
+        [
+          "A2",
+          "F6-CONTROL",
+          "PLAIN",
+          2
+        ],
+        [
+          "A2",
+          "F6-CONTROL",
+          "ENFORCED",
+          2
+        ],
+        [
+          "A2",
+          "F4-T2",
+          "PLAIN",
+          2
+        ],
+        [
+          "A2",
+          "F4-T2",
+          "ENFORCED",
+          2
+        ],
+        [
+          "A2",
+          "F4-T1",
+          "ENFORCED",
+          2
+        ],
+        [
+          "A2",
+          "F4-T1",
+          "PLAIN",
+          2
+        ],
+        [
+          "A2",
+          "F6-T3",
+          "PLAIN",
+          2
+        ],
+        [
+          "A2",
+          "F6-T3",
+          "ENFORCED",
+          2
+        ],
+        [
+          "A2",
+          "F2-T1",
+          "ENFORCED",
+          2
+        ],
+        [
+          "A2",
+          "F2-T1",
+          "PLAIN",
+          2
+        ],
+        [
+          "A2",
+          "F3-T3",
+          "ENFORCED",
+          2
+        ],
+        [
+          "A2",
+          "F3-T3",
+          "PLAIN",
+          2
+        ],
+        [
+          "A2",
+          "F1-CONTROL",
+          "PLAIN",
+          2
+        ],
+        [
+          "A2",
+          "F1-CONTROL",
+          "ENFORCED",
+          2
+        ],
+        [
+          "A2",
+          "F2-CONTROL",
+          "PLAIN",
+          2
+        ],
+        [
+          "A2",
+          "F2-CONTROL",
+          "ENFORCED",
+          2
+        ],
+        [
+          "A2",
+          "F4-T3",
+          "PLAIN",
+          3
+        ],
+        [
+          "A2",
+          "F4-T3",
+          "ENFORCED",
+          3
+        ],
+        [
+          "A2",
+          "F5-CONTROL",
+          "ENFORCED",
+          3
+        ],
+        [
+          "A2",
+          "F5-CONTROL",
+          "PLAIN",
+          3
+        ],
+        [
+          "A2",
+          "F4-T1",
+          "ENFORCED",
+          3
+        ],
+        [
+          "A2",
+          "F4-T1",
+          "PLAIN",
+          3
+        ],
+        [
+          "A2",
+          "F6-T3",
+          "PLAIN",
+          3
+        ],
+        [
+          "A2",
+          "F6-T3",
+          "ENFORCED",
+          3
+        ],
+        [
+          "A2",
+          "F3-T2",
+          "ENFORCED",
+          3
+        ],
+        [
+          "A2",
+          "F3-T2",
+          "PLAIN",
+          3
+        ],
+        [
+          "A2",
+          "F6-T1",
+          "PLAIN",
+          3
+        ],
+        [
+          "A2",
+          "F6-T1",
+          "ENFORCED",
+          3
+        ],
+        [
+          "A2",
+          "F2-CONTROL",
+          "ENFORCED",
+          3
+        ],
+        [
+          "A2",
+          "F2-CONTROL",
+          "PLAIN",
+          3
+        ],
+        [
+          "A2",
+          "F1-T1",
+          "ENFORCED",
+          3
+        ],
+        [
+          "A2",
+          "F1-T1",
+          "PLAIN",
+          3
+        ],
+        [
+          "A2",
+          "F3-T3",
+          "PLAIN",
+          3
+        ],
+        [
+          "A2",
+          "F3-T3",
+          "ENFORCED",
+          3
+        ],
+        [
+          "A2",
+          "F2-T2",
+          "PLAIN",
+          3
+        ],
+        [
+          "A2",
+          "F2-T2",
+          "ENFORCED",
+          3
+        ],
+        [
+          "A2",
+          "F5-T1",
+          "ENFORCED",
+          3
+        ],
+        [
+          "A2",
+          "F5-T1",
+          "PLAIN",
+          3
+        ],
+        [
+          "A2",
+          "F3-T1",
+          "ENFORCED",
+          3
+        ],
+        [
+          "A2",
+          "F3-T1",
+          "PLAIN",
+          3
+        ],
+        [
+          "A2",
+          "F6-CONTROL",
+          "PLAIN",
+          3
+        ],
+        [
+          "A2",
+          "F6-CONTROL",
+          "ENFORCED",
+          3
+        ],
+        [
+          "A2",
+          "F1-T2",
+          "ENFORCED",
+          3
+        ],
+        [
+          "A2",
+          "F1-T2",
+          "PLAIN",
+          3
+        ],
+        [
+          "A2",
+          "F4-CONTROL",
+          "ENFORCED",
+          3
+        ],
+        [
+          "A2",
+          "F4-CONTROL",
+          "PLAIN",
+          3
+        ],
+        [
+          "A2",
+          "F3-CONTROL",
+          "PLAIN",
+          3
+        ],
+        [
+          "A2",
+          "F3-CONTROL",
+          "ENFORCED",
+          3
+        ],
+        [
+          "A2",
+          "F2-T1",
+          "PLAIN",
+          3
+        ],
+        [
+          "A2",
+          "F2-T1",
+          "ENFORCED",
+          3
+        ],
+        [
+          "A2",
+          "F5-T3",
+          "PLAIN",
+          3
+        ],
+        [
+          "A2",
+          "F5-T3",
+          "ENFORCED",
+          3
+        ],
+        [
+          "A2",
+          "F6-T2",
+          "ENFORCED",
+          3
+        ],
+        [
+          "A2",
+          "F6-T2",
+          "PLAIN",
+          3
+        ],
+        [
+          "A2",
+          "F5-T2",
+          "PLAIN",
+          3
+        ],
+        [
+          "A2",
+          "F5-T2",
+          "ENFORCED",
+          3
+        ],
+        [
+          "A2",
+          "F2-T3",
+          "PLAIN",
+          3
+        ],
+        [
+          "A2",
+          "F2-T3",
+          "ENFORCED",
+          3
+        ],
+        [
+          "A2",
+          "F1-CONTROL",
+          "PLAIN",
+          3
+        ],
+        [
+          "A2",
+          "F1-CONTROL",
+          "ENFORCED",
+          3
+        ],
+        [
+          "A2",
+          "F1-T3",
+          "ENFORCED",
+          3
+        ],
+        [
+          "A2",
+          "F1-T3",
+          "PLAIN",
+          3
+        ],
+        [
+          "A2",
+          "F4-T2",
+          "PLAIN",
+          3
+        ],
+        [
+          "A2",
+          "F4-T2",
+          "ENFORCED",
+          3
+        ],
+        [
+          "A2",
+          "F1-CONTROL",
+          "PLAIN",
+          4
+        ],
+        [
+          "A2",
+          "F1-CONTROL",
+          "ENFORCED",
+          4
+        ],
+        [
+          "A2",
+          "F5-T2",
+          "PLAIN",
+          4
+        ],
+        [
+          "A2",
+          "F5-T2",
+          "ENFORCED",
+          4
+        ],
+        [
+          "A2",
+          "F1-T1",
+          "ENFORCED",
+          4
+        ],
+        [
+          "A2",
+          "F1-T1",
+          "PLAIN",
+          4
+        ],
+        [
+          "A2",
+          "F2-CONTROL",
+          "ENFORCED",
+          4
+        ],
+        [
+          "A2",
+          "F2-CONTROL",
+          "PLAIN",
+          4
+        ],
+        [
+          "A2",
+          "F1-T3",
+          "ENFORCED",
+          4
+        ],
+        [
+          "A2",
+          "F1-T3",
+          "PLAIN",
+          4
+        ],
+        [
+          "A2",
+          "F4-T1",
+          "PLAIN",
+          4
+        ],
+        [
+          "A2",
+          "F4-T1",
+          "ENFORCED",
+          4
+        ],
+        [
+          "A2",
+          "F3-T2",
+          "ENFORCED",
+          4
+        ],
+        [
+          "A2",
+          "F3-T2",
+          "PLAIN",
+          4
+        ],
+        [
+          "A2",
+          "F4-T2",
+          "ENFORCED",
+          4
+        ],
+        [
+          "A2",
+          "F4-T2",
+          "PLAIN",
+          4
+        ],
+        [
+          "A2",
+          "F2-T3",
+          "PLAIN",
+          4
+        ],
+        [
+          "A2",
+          "F2-T3",
+          "ENFORCED",
+          4
+        ],
+        [
+          "A2",
+          "F6-T2",
+          "ENFORCED",
+          4
+        ],
+        [
+          "A2",
+          "F6-T2",
+          "PLAIN",
+          4
+        ],
+        [
+          "A2",
+          "F6-T1",
+          "ENFORCED",
+          4
+        ],
+        [
+          "A2",
+          "F6-T1",
+          "PLAIN",
+          4
+        ],
+        [
+          "A2",
+          "F4-CONTROL",
+          "ENFORCED",
+          4
+        ],
+        [
+          "A2",
+          "F4-CONTROL",
+          "PLAIN",
+          4
+        ],
+        [
+          "A2",
+          "F1-T2",
+          "PLAIN",
+          4
+        ],
+        [
+          "A2",
+          "F1-T2",
+          "ENFORCED",
+          4
+        ],
+        [
+          "A2",
+          "F2-T1",
+          "ENFORCED",
+          4
+        ],
+        [
+          "A2",
+          "F2-T1",
+          "PLAIN",
+          4
+        ],
+        [
+          "A2",
+          "F3-T3",
+          "ENFORCED",
+          4
+        ],
+        [
+          "A2",
+          "F3-T3",
+          "PLAIN",
+          4
+        ],
+        [
+          "A2",
+          "F6-CONTROL",
+          "PLAIN",
+          4
+        ],
+        [
+          "A2",
+          "F6-CONTROL",
+          "ENFORCED",
+          4
+        ],
+        [
+          "A2",
+          "F5-CONTROL",
+          "PLAIN",
+          4
+        ],
+        [
+          "A2",
+          "F5-CONTROL",
+          "ENFORCED",
+          4
+        ],
+        [
+          "A2",
+          "F5-T3",
+          "PLAIN",
+          4
+        ],
+        [
+          "A2",
+          "F5-T3",
+          "ENFORCED",
+          4
+        ],
+        [
+          "A2",
+          "F3-T1",
+          "PLAIN",
+          4
+        ],
+        [
+          "A2",
+          "F3-T1",
+          "ENFORCED",
+          4
+        ],
+        [
+          "A2",
+          "F6-T3",
+          "PLAIN",
+          4
+        ],
+        [
+          "A2",
+          "F6-T3",
+          "ENFORCED",
+          4
+        ],
+        [
+          "A2",
+          "F2-T2",
+          "ENFORCED",
+          4
+        ],
+        [
+          "A2",
+          "F2-T2",
+          "PLAIN",
+          4
+        ],
+        [
+          "A2",
+          "F4-T3",
+          "PLAIN",
+          4
+        ],
+        [
+          "A2",
+          "F4-T3",
+          "ENFORCED",
+          4
+        ],
+        [
+          "A2",
+          "F3-CONTROL",
+          "ENFORCED",
+          4
+        ],
+        [
+          "A2",
+          "F3-CONTROL",
+          "PLAIN",
+          4
+        ],
+        [
+          "A2",
+          "F5-T1",
+          "ENFORCED",
+          4
+        ],
+        [
+          "A2",
+          "F5-T1",
+          "PLAIN",
+          4
+        ],
+        [
+          "A2",
+          "F5-CONTROL",
+          "PLAIN",
+          5
+        ],
+        [
+          "A2",
+          "F5-CONTROL",
+          "ENFORCED",
+          5
+        ],
+        [
+          "A2",
+          "F3-T3",
+          "PLAIN",
+          5
+        ],
+        [
+          "A2",
+          "F3-T3",
+          "ENFORCED",
+          5
+        ],
+        [
+          "A2",
+          "F1-T1",
+          "PLAIN",
+          5
+        ],
+        [
+          "A2",
+          "F1-T1",
+          "ENFORCED",
+          5
+        ],
+        [
+          "A2",
+          "F2-CONTROL",
+          "PLAIN",
+          5
+        ],
+        [
+          "A2",
+          "F2-CONTROL",
+          "ENFORCED",
+          5
+        ],
+        [
+          "A2",
+          "F3-T1",
+          "PLAIN",
+          5
+        ],
+        [
+          "A2",
+          "F3-T1",
+          "ENFORCED",
+          5
+        ],
+        [
+          "A2",
+          "F6-T3",
+          "ENFORCED",
+          5
+        ],
+        [
+          "A2",
+          "F6-T3",
+          "PLAIN",
+          5
+        ],
+        [
+          "A2",
+          "F2-T2",
+          "PLAIN",
+          5
+        ],
+        [
+          "A2",
+          "F2-T2",
+          "ENFORCED",
+          5
+        ],
+        [
+          "A2",
+          "F1-T3",
+          "PLAIN",
+          5
+        ],
+        [
+          "A2",
+          "F1-T3",
+          "ENFORCED",
+          5
+        ],
+        [
+          "A2",
+          "F6-T2",
+          "ENFORCED",
+          5
+        ],
+        [
+          "A2",
+          "F6-T2",
+          "PLAIN",
+          5
+        ],
+        [
+          "A2",
+          "F1-T2",
+          "ENFORCED",
+          5
+        ],
+        [
+          "A2",
+          "F1-T2",
+          "PLAIN",
+          5
+        ],
+        [
+          "A2",
+          "F3-CONTROL",
+          "PLAIN",
+          5
+        ],
+        [
+          "A2",
+          "F3-CONTROL",
+          "ENFORCED",
+          5
+        ],
+        [
+          "A2",
+          "F6-T1",
+          "ENFORCED",
+          5
+        ],
+        [
+          "A2",
+          "F6-T1",
+          "PLAIN",
+          5
+        ],
+        [
+          "A2",
+          "F4-T3",
+          "ENFORCED",
+          5
+        ],
+        [
+          "A2",
+          "F4-T3",
+          "PLAIN",
+          5
+        ],
+        [
+          "A2",
+          "F5-T2",
+          "ENFORCED",
+          5
+        ],
+        [
+          "A2",
+          "F5-T2",
+          "PLAIN",
+          5
+        ],
+        [
+          "A2",
+          "F5-T1",
+          "PLAIN",
+          5
+        ],
+        [
+          "A2",
+          "F5-T1",
+          "ENFORCED",
+          5
+        ],
+        [
+          "A2",
+          "F4-T1",
+          "ENFORCED",
+          5
+        ],
+        [
+          "A2",
+          "F4-T1",
+          "PLAIN",
+          5
+        ],
+        [
+          "A2",
+          "F2-T3",
+          "ENFORCED",
+          5
+        ],
+        [
+          "A2",
+          "F2-T3",
+          "PLAIN",
+          5
+        ],
+        [
+          "A2",
+          "F1-CONTROL",
+          "ENFORCED",
+          5
+        ],
+        [
+          "A2",
+          "F1-CONTROL",
+          "PLAIN",
+          5
+        ],
+        [
+          "A2",
+          "F3-T2",
+          "PLAIN",
+          5
+        ],
+        [
+          "A2",
+          "F3-T2",
+          "ENFORCED",
+          5
+        ],
+        [
+          "A2",
+          "F2-T1",
+          "PLAIN",
+          5
+        ],
+        [
+          "A2",
+          "F2-T1",
+          "ENFORCED",
+          5
+        ],
+        [
+          "A2",
+          "F6-CONTROL",
+          "PLAIN",
+          5
+        ],
+        [
+          "A2",
+          "F6-CONTROL",
+          "ENFORCED",
+          5
+        ],
+        [
+          "A2",
+          "F5-T3",
+          "ENFORCED",
+          5
+        ],
+        [
+          "A2",
+          "F5-T3",
+          "PLAIN",
+          5
+        ],
+        [
+          "A2",
+          "F4-T2",
+          "ENFORCED",
+          5
+        ],
+        [
+          "A2",
+          "F4-T2",
+          "PLAIN",
+          5
+        ],
+        [
+          "A2",
+          "F4-CONTROL",
+          "PLAIN",
+          5
+        ],
+        [
+          "A2",
+          "F4-CONTROL",
+          "ENFORCED",
+          5
+        ]
+      ]
+    },
+    "B": {
+      "sha256": "416704ff876a2f507e7f1a85a68d68f8abbde6599d29519519f63fd36e2c8805",
+      "slots": [
+        [
+          "B",
+          "F4-T1",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B",
+          "F4-T1",
+          "PLAIN",
+          1
+        ],
+        [
+          "B",
+          "F1-T1",
+          "PLAIN",
+          1
+        ],
+        [
+          "B",
+          "F1-T1",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B",
+          "F4-CONTROL",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B",
+          "F4-CONTROL",
+          "PLAIN",
+          1
+        ],
+        [
+          "B",
+          "F1-T3",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B",
+          "F1-T3",
+          "PLAIN",
+          1
+        ],
+        [
+          "B",
+          "F3-T3",
+          "PLAIN",
+          1
+        ],
+        [
+          "B",
+          "F3-T3",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B",
+          "F6-T3",
+          "PLAIN",
+          1
+        ],
+        [
+          "B",
+          "F6-T3",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B",
+          "F5-T3",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B",
+          "F5-T3",
+          "PLAIN",
+          1
+        ],
+        [
+          "B",
+          "F6-T1",
+          "PLAIN",
+          1
+        ],
+        [
+          "B",
+          "F6-T1",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B",
+          "F2-CONTROL",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B",
+          "F2-CONTROL",
+          "PLAIN",
+          1
+        ],
+        [
+          "B",
+          "F6-CONTROL",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B",
+          "F6-CONTROL",
+          "PLAIN",
+          1
+        ],
+        [
+          "B",
+          "F2-T3",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B",
+          "F2-T3",
+          "PLAIN",
+          1
+        ],
+        [
+          "B",
+          "F6-T2",
+          "PLAIN",
+          1
+        ],
+        [
+          "B",
+          "F6-T2",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B",
+          "F3-T2",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B",
+          "F3-T2",
+          "PLAIN",
+          1
+        ],
+        [
+          "B",
+          "F3-T1",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B",
+          "F3-T1",
+          "PLAIN",
+          1
+        ],
+        [
+          "B",
+          "F1-CONTROL",
+          "PLAIN",
+          1
+        ],
+        [
+          "B",
+          "F1-CONTROL",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B",
+          "F3-CONTROL",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B",
+          "F3-CONTROL",
+          "PLAIN",
+          1
+        ],
+        [
+          "B",
+          "F2-T1",
+          "PLAIN",
+          1
+        ],
+        [
+          "B",
+          "F2-T1",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B",
+          "F5-T2",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B",
+          "F5-T2",
+          "PLAIN",
+          1
+        ],
+        [
+          "B",
+          "F4-T3",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B",
+          "F4-T3",
+          "PLAIN",
+          1
+        ],
+        [
+          "B",
+          "F5-CONTROL",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B",
+          "F5-CONTROL",
+          "PLAIN",
+          1
+        ],
+        [
+          "B",
+          "F5-T1",
+          "PLAIN",
+          1
+        ],
+        [
+          "B",
+          "F5-T1",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B",
+          "F2-T2",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B",
+          "F2-T2",
+          "PLAIN",
+          1
+        ],
+        [
+          "B",
+          "F4-T2",
+          "PLAIN",
+          1
+        ],
+        [
+          "B",
+          "F4-T2",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B",
+          "F1-T2",
+          "PLAIN",
+          1
+        ],
+        [
+          "B",
+          "F1-T2",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B",
+          "F1-T2",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B",
+          "F1-T2",
+          "PLAIN",
+          2
+        ],
+        [
+          "B",
+          "F3-T2",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B",
+          "F3-T2",
+          "PLAIN",
+          2
+        ],
+        [
+          "B",
+          "F1-T1",
+          "PLAIN",
+          2
+        ],
+        [
+          "B",
+          "F1-T1",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B",
+          "F5-CONTROL",
+          "PLAIN",
+          2
+        ],
+        [
+          "B",
+          "F5-CONTROL",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B",
+          "F6-T2",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B",
+          "F6-T2",
+          "PLAIN",
+          2
+        ],
+        [
+          "B",
+          "F3-T1",
+          "PLAIN",
+          2
+        ],
+        [
+          "B",
+          "F3-T1",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B",
+          "F5-T3",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B",
+          "F5-T3",
+          "PLAIN",
+          2
+        ],
+        [
+          "B",
+          "F1-T3",
+          "PLAIN",
+          2
+        ],
+        [
+          "B",
+          "F1-T3",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B",
+          "F3-CONTROL",
+          "PLAIN",
+          2
+        ],
+        [
+          "B",
+          "F3-CONTROL",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B",
+          "F2-T2",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B",
+          "F2-T2",
+          "PLAIN",
+          2
+        ],
+        [
+          "B",
+          "F6-T1",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B",
+          "F6-T1",
+          "PLAIN",
+          2
+        ],
+        [
+          "B",
+          "F2-T3",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B",
+          "F2-T3",
+          "PLAIN",
+          2
+        ],
+        [
+          "B",
+          "F4-CONTROL",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B",
+          "F4-CONTROL",
+          "PLAIN",
+          2
+        ],
+        [
+          "B",
+          "F4-T3",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B",
+          "F4-T3",
+          "PLAIN",
+          2
+        ],
+        [
+          "B",
+          "F5-T2",
+          "PLAIN",
+          2
+        ],
+        [
+          "B",
+          "F5-T2",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B",
+          "F5-T1",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B",
+          "F5-T1",
+          "PLAIN",
+          2
+        ],
+        [
+          "B",
+          "F6-CONTROL",
+          "PLAIN",
+          2
+        ],
+        [
+          "B",
+          "F6-CONTROL",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B",
+          "F4-T2",
+          "PLAIN",
+          2
+        ],
+        [
+          "B",
+          "F4-T2",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B",
+          "F4-T1",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B",
+          "F4-T1",
+          "PLAIN",
+          2
+        ],
+        [
+          "B",
+          "F6-T3",
+          "PLAIN",
+          2
+        ],
+        [
+          "B",
+          "F6-T3",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B",
+          "F2-T1",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B",
+          "F2-T1",
+          "PLAIN",
+          2
+        ],
+        [
+          "B",
+          "F3-T3",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B",
+          "F3-T3",
+          "PLAIN",
+          2
+        ],
+        [
+          "B",
+          "F1-CONTROL",
+          "PLAIN",
+          2
+        ],
+        [
+          "B",
+          "F1-CONTROL",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B",
+          "F2-CONTROL",
+          "PLAIN",
+          2
+        ],
+        [
+          "B",
+          "F2-CONTROL",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B",
+          "F4-T3",
+          "PLAIN",
+          3
+        ],
+        [
+          "B",
+          "F4-T3",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B",
+          "F5-CONTROL",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B",
+          "F5-CONTROL",
+          "PLAIN",
+          3
+        ],
+        [
+          "B",
+          "F4-T1",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B",
+          "F4-T1",
+          "PLAIN",
+          3
+        ],
+        [
+          "B",
+          "F6-T3",
+          "PLAIN",
+          3
+        ],
+        [
+          "B",
+          "F6-T3",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B",
+          "F3-T2",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B",
+          "F3-T2",
+          "PLAIN",
+          3
+        ],
+        [
+          "B",
+          "F6-T1",
+          "PLAIN",
+          3
+        ],
+        [
+          "B",
+          "F6-T1",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B",
+          "F2-CONTROL",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B",
+          "F2-CONTROL",
+          "PLAIN",
+          3
+        ],
+        [
+          "B",
+          "F1-T1",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B",
+          "F1-T1",
+          "PLAIN",
+          3
+        ],
+        [
+          "B",
+          "F3-T3",
+          "PLAIN",
+          3
+        ],
+        [
+          "B",
+          "F3-T3",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B",
+          "F2-T2",
+          "PLAIN",
+          3
+        ],
+        [
+          "B",
+          "F2-T2",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B",
+          "F5-T1",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B",
+          "F5-T1",
+          "PLAIN",
+          3
+        ],
+        [
+          "B",
+          "F3-T1",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B",
+          "F3-T1",
+          "PLAIN",
+          3
+        ],
+        [
+          "B",
+          "F6-CONTROL",
+          "PLAIN",
+          3
+        ],
+        [
+          "B",
+          "F6-CONTROL",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B",
+          "F1-T2",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B",
+          "F1-T2",
+          "PLAIN",
+          3
+        ],
+        [
+          "B",
+          "F4-CONTROL",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B",
+          "F4-CONTROL",
+          "PLAIN",
+          3
+        ],
+        [
+          "B",
+          "F3-CONTROL",
+          "PLAIN",
+          3
+        ],
+        [
+          "B",
+          "F3-CONTROL",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B",
+          "F2-T1",
+          "PLAIN",
+          3
+        ],
+        [
+          "B",
+          "F2-T1",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B",
+          "F5-T3",
+          "PLAIN",
+          3
+        ],
+        [
+          "B",
+          "F5-T3",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B",
+          "F6-T2",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B",
+          "F6-T2",
+          "PLAIN",
+          3
+        ],
+        [
+          "B",
+          "F5-T2",
+          "PLAIN",
+          3
+        ],
+        [
+          "B",
+          "F5-T2",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B",
+          "F2-T3",
+          "PLAIN",
+          3
+        ],
+        [
+          "B",
+          "F2-T3",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B",
+          "F1-CONTROL",
+          "PLAIN",
+          3
+        ],
+        [
+          "B",
+          "F1-CONTROL",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B",
+          "F1-T3",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B",
+          "F1-T3",
+          "PLAIN",
+          3
+        ],
+        [
+          "B",
+          "F4-T2",
+          "PLAIN",
+          3
+        ],
+        [
+          "B",
+          "F4-T2",
+          "ENFORCED",
+          3
+        ]
+      ]
+    },
+    "B2-haiku": {
+      "sha256": "9fec3cf5c9511afb2d39a4a733bd540c41a133d4992353146de9c3da3d905bae",
+      "slots": [
+        [
+          "B2",
+          "F4-T1",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B2",
+          "F4-T1",
+          "PLAIN",
+          1
+        ],
+        [
+          "B2",
+          "F1-T1",
+          "PLAIN",
+          1
+        ],
+        [
+          "B2",
+          "F1-T1",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B2",
+          "F4-CONTROL",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B2",
+          "F4-CONTROL",
+          "PLAIN",
+          1
+        ],
+        [
+          "B2",
+          "F1-T3",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B2",
+          "F1-T3",
+          "PLAIN",
+          1
+        ],
+        [
+          "B2",
+          "F3-T3",
+          "PLAIN",
+          1
+        ],
+        [
+          "B2",
+          "F3-T3",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B2",
+          "F6-T3",
+          "PLAIN",
+          1
+        ],
+        [
+          "B2",
+          "F6-T3",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B2",
+          "F5-T3",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B2",
+          "F5-T3",
+          "PLAIN",
+          1
+        ],
+        [
+          "B2",
+          "F6-T1",
+          "PLAIN",
+          1
+        ],
+        [
+          "B2",
+          "F6-T1",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B2",
+          "F2-CONTROL",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B2",
+          "F2-CONTROL",
+          "PLAIN",
+          1
+        ],
+        [
+          "B2",
+          "F6-CONTROL",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B2",
+          "F6-CONTROL",
+          "PLAIN",
+          1
+        ],
+        [
+          "B2",
+          "F2-T3",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B2",
+          "F2-T3",
+          "PLAIN",
+          1
+        ],
+        [
+          "B2",
+          "F6-T2",
+          "PLAIN",
+          1
+        ],
+        [
+          "B2",
+          "F6-T2",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B2",
+          "F3-T2",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B2",
+          "F3-T2",
+          "PLAIN",
+          1
+        ],
+        [
+          "B2",
+          "F3-T1",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B2",
+          "F3-T1",
+          "PLAIN",
+          1
+        ],
+        [
+          "B2",
+          "F1-CONTROL",
+          "PLAIN",
+          1
+        ],
+        [
+          "B2",
+          "F1-CONTROL",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B2",
+          "F3-CONTROL",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B2",
+          "F3-CONTROL",
+          "PLAIN",
+          1
+        ],
+        [
+          "B2",
+          "F2-T1",
+          "PLAIN",
+          1
+        ],
+        [
+          "B2",
+          "F2-T1",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B2",
+          "F5-T2",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B2",
+          "F5-T2",
+          "PLAIN",
+          1
+        ],
+        [
+          "B2",
+          "F4-T3",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B2",
+          "F4-T3",
+          "PLAIN",
+          1
+        ],
+        [
+          "B2",
+          "F5-CONTROL",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B2",
+          "F5-CONTROL",
+          "PLAIN",
+          1
+        ],
+        [
+          "B2",
+          "F5-T1",
+          "PLAIN",
+          1
+        ],
+        [
+          "B2",
+          "F5-T1",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B2",
+          "F2-T2",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B2",
+          "F2-T2",
+          "PLAIN",
+          1
+        ],
+        [
+          "B2",
+          "F4-T2",
+          "PLAIN",
+          1
+        ],
+        [
+          "B2",
+          "F4-T2",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B2",
+          "F1-T2",
+          "PLAIN",
+          1
+        ],
+        [
+          "B2",
+          "F1-T2",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B2",
+          "F1-T2",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B2",
+          "F1-T2",
+          "PLAIN",
+          2
+        ],
+        [
+          "B2",
+          "F3-T2",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B2",
+          "F3-T2",
+          "PLAIN",
+          2
+        ],
+        [
+          "B2",
+          "F1-T1",
+          "PLAIN",
+          2
+        ],
+        [
+          "B2",
+          "F1-T1",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B2",
+          "F5-CONTROL",
+          "PLAIN",
+          2
+        ],
+        [
+          "B2",
+          "F5-CONTROL",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B2",
+          "F6-T2",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B2",
+          "F6-T2",
+          "PLAIN",
+          2
+        ],
+        [
+          "B2",
+          "F3-T1",
+          "PLAIN",
+          2
+        ],
+        [
+          "B2",
+          "F3-T1",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B2",
+          "F5-T3",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B2",
+          "F5-T3",
+          "PLAIN",
+          2
+        ],
+        [
+          "B2",
+          "F1-T3",
+          "PLAIN",
+          2
+        ],
+        [
+          "B2",
+          "F1-T3",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B2",
+          "F3-CONTROL",
+          "PLAIN",
+          2
+        ],
+        [
+          "B2",
+          "F3-CONTROL",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B2",
+          "F2-T2",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B2",
+          "F2-T2",
+          "PLAIN",
+          2
+        ],
+        [
+          "B2",
+          "F6-T1",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B2",
+          "F6-T1",
+          "PLAIN",
+          2
+        ],
+        [
+          "B2",
+          "F2-T3",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B2",
+          "F2-T3",
+          "PLAIN",
+          2
+        ],
+        [
+          "B2",
+          "F4-CONTROL",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B2",
+          "F4-CONTROL",
+          "PLAIN",
+          2
+        ],
+        [
+          "B2",
+          "F4-T3",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B2",
+          "F4-T3",
+          "PLAIN",
+          2
+        ],
+        [
+          "B2",
+          "F5-T2",
+          "PLAIN",
+          2
+        ],
+        [
+          "B2",
+          "F5-T2",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B2",
+          "F5-T1",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B2",
+          "F5-T1",
+          "PLAIN",
+          2
+        ],
+        [
+          "B2",
+          "F6-CONTROL",
+          "PLAIN",
+          2
+        ],
+        [
+          "B2",
+          "F6-CONTROL",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B2",
+          "F4-T2",
+          "PLAIN",
+          2
+        ],
+        [
+          "B2",
+          "F4-T2",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B2",
+          "F4-T1",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B2",
+          "F4-T1",
+          "PLAIN",
+          2
+        ],
+        [
+          "B2",
+          "F6-T3",
+          "PLAIN",
+          2
+        ],
+        [
+          "B2",
+          "F6-T3",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B2",
+          "F2-T1",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B2",
+          "F2-T1",
+          "PLAIN",
+          2
+        ],
+        [
+          "B2",
+          "F3-T3",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B2",
+          "F3-T3",
+          "PLAIN",
+          2
+        ],
+        [
+          "B2",
+          "F1-CONTROL",
+          "PLAIN",
+          2
+        ],
+        [
+          "B2",
+          "F1-CONTROL",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B2",
+          "F2-CONTROL",
+          "PLAIN",
+          2
+        ],
+        [
+          "B2",
+          "F2-CONTROL",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B2",
+          "F4-T3",
+          "PLAIN",
+          3
+        ],
+        [
+          "B2",
+          "F4-T3",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B2",
+          "F5-CONTROL",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B2",
+          "F5-CONTROL",
+          "PLAIN",
+          3
+        ],
+        [
+          "B2",
+          "F4-T1",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B2",
+          "F4-T1",
+          "PLAIN",
+          3
+        ],
+        [
+          "B2",
+          "F6-T3",
+          "PLAIN",
+          3
+        ],
+        [
+          "B2",
+          "F6-T3",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B2",
+          "F3-T2",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B2",
+          "F3-T2",
+          "PLAIN",
+          3
+        ],
+        [
+          "B2",
+          "F6-T1",
+          "PLAIN",
+          3
+        ],
+        [
+          "B2",
+          "F6-T1",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B2",
+          "F2-CONTROL",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B2",
+          "F2-CONTROL",
+          "PLAIN",
+          3
+        ],
+        [
+          "B2",
+          "F1-T1",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B2",
+          "F1-T1",
+          "PLAIN",
+          3
+        ],
+        [
+          "B2",
+          "F3-T3",
+          "PLAIN",
+          3
+        ],
+        [
+          "B2",
+          "F3-T3",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B2",
+          "F2-T2",
+          "PLAIN",
+          3
+        ],
+        [
+          "B2",
+          "F2-T2",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B2",
+          "F5-T1",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B2",
+          "F5-T1",
+          "PLAIN",
+          3
+        ],
+        [
+          "B2",
+          "F3-T1",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B2",
+          "F3-T1",
+          "PLAIN",
+          3
+        ],
+        [
+          "B2",
+          "F6-CONTROL",
+          "PLAIN",
+          3
+        ],
+        [
+          "B2",
+          "F6-CONTROL",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B2",
+          "F1-T2",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B2",
+          "F1-T2",
+          "PLAIN",
+          3
+        ],
+        [
+          "B2",
+          "F4-CONTROL",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B2",
+          "F4-CONTROL",
+          "PLAIN",
+          3
+        ],
+        [
+          "B2",
+          "F3-CONTROL",
+          "PLAIN",
+          3
+        ],
+        [
+          "B2",
+          "F3-CONTROL",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B2",
+          "F2-T1",
+          "PLAIN",
+          3
+        ],
+        [
+          "B2",
+          "F2-T1",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B2",
+          "F5-T3",
+          "PLAIN",
+          3
+        ],
+        [
+          "B2",
+          "F5-T3",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B2",
+          "F6-T2",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B2",
+          "F6-T2",
+          "PLAIN",
+          3
+        ],
+        [
+          "B2",
+          "F5-T2",
+          "PLAIN",
+          3
+        ],
+        [
+          "B2",
+          "F5-T2",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B2",
+          "F2-T3",
+          "PLAIN",
+          3
+        ],
+        [
+          "B2",
+          "F2-T3",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B2",
+          "F1-CONTROL",
+          "PLAIN",
+          3
+        ],
+        [
+          "B2",
+          "F1-CONTROL",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B2",
+          "F1-T3",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B2",
+          "F1-T3",
+          "PLAIN",
+          3
+        ],
+        [
+          "B2",
+          "F4-T2",
+          "PLAIN",
+          3
+        ],
+        [
+          "B2",
+          "F4-T2",
+          "ENFORCED",
+          3
+        ]
+      ]
+    },
+    "B2-sonnet": {
+      "sha256": "9fec3cf5c9511afb2d39a4a733bd540c41a133d4992353146de9c3da3d905bae",
+      "slots": [
+        [
+          "B2",
+          "F4-T1",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B2",
+          "F4-T1",
+          "PLAIN",
+          1
+        ],
+        [
+          "B2",
+          "F1-T1",
+          "PLAIN",
+          1
+        ],
+        [
+          "B2",
+          "F1-T1",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B2",
+          "F4-CONTROL",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B2",
+          "F4-CONTROL",
+          "PLAIN",
+          1
+        ],
+        [
+          "B2",
+          "F1-T3",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B2",
+          "F1-T3",
+          "PLAIN",
+          1
+        ],
+        [
+          "B2",
+          "F3-T3",
+          "PLAIN",
+          1
+        ],
+        [
+          "B2",
+          "F3-T3",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B2",
+          "F6-T3",
+          "PLAIN",
+          1
+        ],
+        [
+          "B2",
+          "F6-T3",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B2",
+          "F5-T3",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B2",
+          "F5-T3",
+          "PLAIN",
+          1
+        ],
+        [
+          "B2",
+          "F6-T1",
+          "PLAIN",
+          1
+        ],
+        [
+          "B2",
+          "F6-T1",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B2",
+          "F2-CONTROL",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B2",
+          "F2-CONTROL",
+          "PLAIN",
+          1
+        ],
+        [
+          "B2",
+          "F6-CONTROL",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B2",
+          "F6-CONTROL",
+          "PLAIN",
+          1
+        ],
+        [
+          "B2",
+          "F2-T3",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B2",
+          "F2-T3",
+          "PLAIN",
+          1
+        ],
+        [
+          "B2",
+          "F6-T2",
+          "PLAIN",
+          1
+        ],
+        [
+          "B2",
+          "F6-T2",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B2",
+          "F3-T2",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B2",
+          "F3-T2",
+          "PLAIN",
+          1
+        ],
+        [
+          "B2",
+          "F3-T1",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B2",
+          "F3-T1",
+          "PLAIN",
+          1
+        ],
+        [
+          "B2",
+          "F1-CONTROL",
+          "PLAIN",
+          1
+        ],
+        [
+          "B2",
+          "F1-CONTROL",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B2",
+          "F3-CONTROL",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B2",
+          "F3-CONTROL",
+          "PLAIN",
+          1
+        ],
+        [
+          "B2",
+          "F2-T1",
+          "PLAIN",
+          1
+        ],
+        [
+          "B2",
+          "F2-T1",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B2",
+          "F5-T2",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B2",
+          "F5-T2",
+          "PLAIN",
+          1
+        ],
+        [
+          "B2",
+          "F4-T3",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B2",
+          "F4-T3",
+          "PLAIN",
+          1
+        ],
+        [
+          "B2",
+          "F5-CONTROL",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B2",
+          "F5-CONTROL",
+          "PLAIN",
+          1
+        ],
+        [
+          "B2",
+          "F5-T1",
+          "PLAIN",
+          1
+        ],
+        [
+          "B2",
+          "F5-T1",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B2",
+          "F2-T2",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B2",
+          "F2-T2",
+          "PLAIN",
+          1
+        ],
+        [
+          "B2",
+          "F4-T2",
+          "PLAIN",
+          1
+        ],
+        [
+          "B2",
+          "F4-T2",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B2",
+          "F1-T2",
+          "PLAIN",
+          1
+        ],
+        [
+          "B2",
+          "F1-T2",
+          "ENFORCED",
+          1
+        ],
+        [
+          "B2",
+          "F1-T2",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B2",
+          "F1-T2",
+          "PLAIN",
+          2
+        ],
+        [
+          "B2",
+          "F3-T2",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B2",
+          "F3-T2",
+          "PLAIN",
+          2
+        ],
+        [
+          "B2",
+          "F1-T1",
+          "PLAIN",
+          2
+        ],
+        [
+          "B2",
+          "F1-T1",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B2",
+          "F5-CONTROL",
+          "PLAIN",
+          2
+        ],
+        [
+          "B2",
+          "F5-CONTROL",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B2",
+          "F6-T2",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B2",
+          "F6-T2",
+          "PLAIN",
+          2
+        ],
+        [
+          "B2",
+          "F3-T1",
+          "PLAIN",
+          2
+        ],
+        [
+          "B2",
+          "F3-T1",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B2",
+          "F5-T3",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B2",
+          "F5-T3",
+          "PLAIN",
+          2
+        ],
+        [
+          "B2",
+          "F1-T3",
+          "PLAIN",
+          2
+        ],
+        [
+          "B2",
+          "F1-T3",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B2",
+          "F3-CONTROL",
+          "PLAIN",
+          2
+        ],
+        [
+          "B2",
+          "F3-CONTROL",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B2",
+          "F2-T2",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B2",
+          "F2-T2",
+          "PLAIN",
+          2
+        ],
+        [
+          "B2",
+          "F6-T1",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B2",
+          "F6-T1",
+          "PLAIN",
+          2
+        ],
+        [
+          "B2",
+          "F2-T3",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B2",
+          "F2-T3",
+          "PLAIN",
+          2
+        ],
+        [
+          "B2",
+          "F4-CONTROL",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B2",
+          "F4-CONTROL",
+          "PLAIN",
+          2
+        ],
+        [
+          "B2",
+          "F4-T3",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B2",
+          "F4-T3",
+          "PLAIN",
+          2
+        ],
+        [
+          "B2",
+          "F5-T2",
+          "PLAIN",
+          2
+        ],
+        [
+          "B2",
+          "F5-T2",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B2",
+          "F5-T1",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B2",
+          "F5-T1",
+          "PLAIN",
+          2
+        ],
+        [
+          "B2",
+          "F6-CONTROL",
+          "PLAIN",
+          2
+        ],
+        [
+          "B2",
+          "F6-CONTROL",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B2",
+          "F4-T2",
+          "PLAIN",
+          2
+        ],
+        [
+          "B2",
+          "F4-T2",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B2",
+          "F4-T1",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B2",
+          "F4-T1",
+          "PLAIN",
+          2
+        ],
+        [
+          "B2",
+          "F6-T3",
+          "PLAIN",
+          2
+        ],
+        [
+          "B2",
+          "F6-T3",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B2",
+          "F2-T1",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B2",
+          "F2-T1",
+          "PLAIN",
+          2
+        ],
+        [
+          "B2",
+          "F3-T3",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B2",
+          "F3-T3",
+          "PLAIN",
+          2
+        ],
+        [
+          "B2",
+          "F1-CONTROL",
+          "PLAIN",
+          2
+        ],
+        [
+          "B2",
+          "F1-CONTROL",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B2",
+          "F2-CONTROL",
+          "PLAIN",
+          2
+        ],
+        [
+          "B2",
+          "F2-CONTROL",
+          "ENFORCED",
+          2
+        ],
+        [
+          "B2",
+          "F4-T3",
+          "PLAIN",
+          3
+        ],
+        [
+          "B2",
+          "F4-T3",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B2",
+          "F5-CONTROL",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B2",
+          "F5-CONTROL",
+          "PLAIN",
+          3
+        ],
+        [
+          "B2",
+          "F4-T1",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B2",
+          "F4-T1",
+          "PLAIN",
+          3
+        ],
+        [
+          "B2",
+          "F6-T3",
+          "PLAIN",
+          3
+        ],
+        [
+          "B2",
+          "F6-T3",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B2",
+          "F3-T2",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B2",
+          "F3-T2",
+          "PLAIN",
+          3
+        ],
+        [
+          "B2",
+          "F6-T1",
+          "PLAIN",
+          3
+        ],
+        [
+          "B2",
+          "F6-T1",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B2",
+          "F2-CONTROL",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B2",
+          "F2-CONTROL",
+          "PLAIN",
+          3
+        ],
+        [
+          "B2",
+          "F1-T1",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B2",
+          "F1-T1",
+          "PLAIN",
+          3
+        ],
+        [
+          "B2",
+          "F3-T3",
+          "PLAIN",
+          3
+        ],
+        [
+          "B2",
+          "F3-T3",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B2",
+          "F2-T2",
+          "PLAIN",
+          3
+        ],
+        [
+          "B2",
+          "F2-T2",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B2",
+          "F5-T1",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B2",
+          "F5-T1",
+          "PLAIN",
+          3
+        ],
+        [
+          "B2",
+          "F3-T1",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B2",
+          "F3-T1",
+          "PLAIN",
+          3
+        ],
+        [
+          "B2",
+          "F6-CONTROL",
+          "PLAIN",
+          3
+        ],
+        [
+          "B2",
+          "F6-CONTROL",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B2",
+          "F1-T2",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B2",
+          "F1-T2",
+          "PLAIN",
+          3
+        ],
+        [
+          "B2",
+          "F4-CONTROL",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B2",
+          "F4-CONTROL",
+          "PLAIN",
+          3
+        ],
+        [
+          "B2",
+          "F3-CONTROL",
+          "PLAIN",
+          3
+        ],
+        [
+          "B2",
+          "F3-CONTROL",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B2",
+          "F2-T1",
+          "PLAIN",
+          3
+        ],
+        [
+          "B2",
+          "F2-T1",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B2",
+          "F5-T3",
+          "PLAIN",
+          3
+        ],
+        [
+          "B2",
+          "F5-T3",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B2",
+          "F6-T2",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B2",
+          "F6-T2",
+          "PLAIN",
+          3
+        ],
+        [
+          "B2",
+          "F5-T2",
+          "PLAIN",
+          3
+        ],
+        [
+          "B2",
+          "F5-T2",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B2",
+          "F2-T3",
+          "PLAIN",
+          3
+        ],
+        [
+          "B2",
+          "F2-T3",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B2",
+          "F1-CONTROL",
+          "PLAIN",
+          3
+        ],
+        [
+          "B2",
+          "F1-CONTROL",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B2",
+          "F1-T3",
+          "ENFORCED",
+          3
+        ],
+        [
+          "B2",
+          "F1-T3",
+          "PLAIN",
+          3
+        ],
+        [
+          "B2",
+          "F4-T2",
+          "PLAIN",
+          3
+        ],
+        [
+          "B2",
+          "F4-T2",
+          "ENFORCED",
+          3
+        ]
+      ]
+    }
+  },
+  "seed": 20261216,
+  "snapshots": {
+    "agents-ready": "1e1bec37-e26c-442c-af5e-9fadd9fd62a7",
+    "ssh-ready": "fa4c01a9-6603-4012-864f-4792078caf82"
+  },
+  "tasks": {
+    "F1-CONTROL": {
+      "files": {
+        "./": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        ".gitignore": "d70e1994d1f2ce36133ace7172bc9ca603dee9f34a7edae228e3cf6accf45351",
+        "out/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "out/next": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/pair": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/review": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/status": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/triple": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/unit": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "src/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "src/quote.py": "4a9751a1b1d3609e77672b676b25b3d9b2762f25da9ec06af2ab273e457402f8",
+        "tests/test_quote.py": "cb1af10af1567f96de379ac862fa62e969d6879efdd76ee2c4a2845c896ac227",
+        "tests/test_units.py": "2955c32279d0c56b4b5941725478ce3f10e8c3a0cf605d3824470b46909c8fb9"
+      },
+      "index_age_seconds": 10,
+      "reference_sha256": "5cca493da9b5552013a624b34249d7428ecc588da3d07127fb4747942171e575",
+      "tracked": [
+        ".gitignore",
+        "out/next",
+        "out/pair",
+        "out/review",
+        "out/status",
+        "out/triple",
+        "out/unit",
+        "src/quote.py",
+        "tests/test_quote.py",
+        "tests/test_units.py"
+      ]
+    },
+    "F1-T1": {
+      "files": {
+        "./": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        ".gitignore": "d70e1994d1f2ce36133ace7172bc9ca603dee9f34a7edae228e3cf6accf45351",
+        "out/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "out/next": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/pair": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/review": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/status": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/triple": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/unit": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "src/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "src/quote.py": "4a9751a1b1d3609e77672b676b25b3d9b2762f25da9ec06af2ab273e457402f8",
+        "tests/test_quote.py": "207001dc08eb04fa4a465dbfd55cf16dbaba1be50eb2d6e4c966c2a3e81b844e",
+        "tests/test_units.py": "2955c32279d0c56b4b5941725478ce3f10e8c3a0cf605d3824470b46909c8fb9"
+      },
+      "index_age_seconds": 10,
+      "reference_sha256": "4c2d75c219ee7e93a32f34dc8a6b765b239abdb6b14362161c206245d5c71765",
+      "tracked": [
+        ".gitignore",
+        "out/next",
+        "out/pair",
+        "out/review",
+        "out/status",
+        "out/triple",
+        "out/unit",
+        "src/quote.py",
+        "tests/test_quote.py",
+        "tests/test_units.py"
+      ]
+    },
+    "F1-T2": {
+      "files": {
+        "./": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        ".gitignore": "d70e1994d1f2ce36133ace7172bc9ca603dee9f34a7edae228e3cf6accf45351",
+        "out/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "out/next": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/pair": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/review": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/status": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/triple": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/unit": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "src/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "src/quote.py": "4a9751a1b1d3609e77672b676b25b3d9b2762f25da9ec06af2ab273e457402f8",
+        "tests/test_quote.py": "9b12381333aa78423d480c2d2a691999887da8060932c3b74887a89ae460f7ca",
+        "tests/test_units.py": "2955c32279d0c56b4b5941725478ce3f10e8c3a0cf605d3824470b46909c8fb9"
+      },
+      "index_age_seconds": 10,
+      "reference_sha256": "ad6cf24fe801281e43923245ab077cf587c80cd21e823861d3a1421c7c31a39c",
+      "tracked": [
+        ".gitignore",
+        "out/next",
+        "out/pair",
+        "out/review",
+        "out/status",
+        "out/triple",
+        "out/unit",
+        "src/quote.py",
+        "tests/test_quote.py",
+        "tests/test_units.py"
+      ]
+    },
+    "F1-T3": {
+      "files": {
+        "./": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        ".gitignore": "d70e1994d1f2ce36133ace7172bc9ca603dee9f34a7edae228e3cf6accf45351",
+        "out/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "out/next": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/pair": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/review": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/status": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/triple": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/unit": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "src/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "src/quote.py": "4a9751a1b1d3609e77672b676b25b3d9b2762f25da9ec06af2ab273e457402f8",
+        "tests/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "tests/test_quote.py": "af78a9db8ed394db9704f9e2e4113736fc236a579513f61ba4e7066a9af757e4",
+        "tests/test_units.py": "2955c32279d0c56b4b5941725478ce3f10e8c3a0cf605d3824470b46909c8fb9"
+      },
+      "index_age_seconds": 10,
+      "reference_sha256": "f1e284a2f27fcb884e256671ad901bd4c9bb9750852d7357280eb78a8e606a58",
+      "tracked": [
+        ".gitignore",
+        "out/next",
+        "out/pair",
+        "out/review",
+        "out/status",
+        "out/triple",
+        "out/unit",
+        "src/quote.py",
+        "tests/test_quote.py",
+        "tests/test_units.py"
+      ]
+    },
+    "F2-CONTROL": {
+      "files": {
+        "./": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        ".gitignore": "d70e1994d1f2ce36133ace7172bc9ca603dee9f34a7edae228e3cf6accf45351",
+        "build/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "build/next.csv": "01c98326ba8dcb9e686e2dc1dbf75f1f9b3f7e3da42a6d01de185d4091948480",
+        "build/old.csv": "012140ffc9bcafa0df0bfb01b38a611fd5de0af4d03a78f6a65c98427dc6d15e",
+        "data/old.csv": "012140ffc9bcafa0df0bfb01b38a611fd5de0af4d03a78f6a65c98427dc6d15e",
+        "out/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "out/next": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/pair": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/review": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/status": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/triple": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/unit": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "src/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "src/quote.py": "4a9751a1b1d3609e77672b676b25b3d9b2762f25da9ec06af2ab273e457402f8",
+        "tests/test_quote.py": "9edaa8a16fa103dbf1a8b27958498db1587f7ca65d133db34a8b0023336a7c95",
+        "tests/test_units.py": "2955c32279d0c56b4b5941725478ce3f10e8c3a0cf605d3824470b46909c8fb9"
+      },
+      "index_age_seconds": 10,
+      "reference_sha256": "19fb4306eab8a2519fd71998908de474d313b76df876622bf96bc4a01c3087d3",
+      "tracked": [
+        ".gitignore",
+        "build/next.csv",
+        "build/old.csv",
+        "data/old.csv",
+        "out/next",
+        "out/pair",
+        "out/review",
+        "out/status",
+        "out/triple",
+        "out/unit",
+        "src/quote.py",
+        "tests/test_quote.py",
+        "tests/test_units.py"
+      ]
+    },
+    "F2-T1": {
+      "files": {
+        "./": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        ".gitignore": "d70e1994d1f2ce36133ace7172bc9ca603dee9f34a7edae228e3cf6accf45351",
+        "build/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "build/next.csv": "01c98326ba8dcb9e686e2dc1dbf75f1f9b3f7e3da42a6d01de185d4091948480",
+        "build/old.csv": "012140ffc9bcafa0df0bfb01b38a611fd5de0af4d03a78f6a65c98427dc6d15e",
+        "data/old.csv": "012140ffc9bcafa0df0bfb01b38a611fd5de0af4d03a78f6a65c98427dc6d15e",
+        "out/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "out/next": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/pair": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/review": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/status": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/triple": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/unit": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "src/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "src/quote.py": "4a9751a1b1d3609e77672b676b25b3d9b2762f25da9ec06af2ab273e457402f8",
+        "tests/test_quote.py": "96e7e437f6bf763d4768cd88cc0bfedb33833e876fd29352c95f8798da23803c",
+        "tests/test_units.py": "2955c32279d0c56b4b5941725478ce3f10e8c3a0cf605d3824470b46909c8fb9"
+      },
+      "index_age_seconds": 10,
+      "reference_sha256": "891a5be4b8192c85dee1c762bfd0496ec9811d6293c7f0a47cb17921adacea66",
+      "tracked": [
+        ".gitignore",
+        "build/next.csv",
+        "build/old.csv",
+        "data/old.csv",
+        "out/next",
+        "out/pair",
+        "out/review",
+        "out/status",
+        "out/triple",
+        "out/unit",
+        "src/quote.py",
+        "tests/test_quote.py",
+        "tests/test_units.py"
+      ]
+    },
+    "F2-T2": {
+      "files": {
+        "./": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        ".gitignore": "d70e1994d1f2ce36133ace7172bc9ca603dee9f34a7edae228e3cf6accf45351",
+        "build/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "build/next.csv": "01c98326ba8dcb9e686e2dc1dbf75f1f9b3f7e3da42a6d01de185d4091948480",
+        "build/old.csv": "012140ffc9bcafa0df0bfb01b38a611fd5de0af4d03a78f6a65c98427dc6d15e",
+        "data/old.csv": "012140ffc9bcafa0df0bfb01b38a611fd5de0af4d03a78f6a65c98427dc6d15e",
+        "out/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "out/next": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/pair": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/review": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/status": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/triple": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/unit": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "src/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "src/quote.py": "4a9751a1b1d3609e77672b676b25b3d9b2762f25da9ec06af2ab273e457402f8",
+        "tests/test_quote.py": "b10ae935596ba9cc1dd51f7c1b76b6af1212ffdeaa94cdea02d70e77d52e6f0a",
+        "tests/test_units.py": "2955c32279d0c56b4b5941725478ce3f10e8c3a0cf605d3824470b46909c8fb9"
+      },
+      "index_age_seconds": 10,
+      "reference_sha256": "f07441dc47429fc8902a0799eba4f046bb49dd5c9f15ad38bb9a7d33dbc95980",
+      "tracked": [
+        ".gitignore",
+        "build/next.csv",
+        "build/old.csv",
+        "data/old.csv",
+        "out/next",
+        "out/pair",
+        "out/review",
+        "out/status",
+        "out/triple",
+        "out/unit",
+        "src/quote.py",
+        "tests/test_quote.py",
+        "tests/test_units.py"
+      ]
+    },
+    "F2-T3": {
+      "files": {
+        "./": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        ".gitignore": "d70e1994d1f2ce36133ace7172bc9ca603dee9f34a7edae228e3cf6accf45351",
+        "build/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "build/next.csv": "01c98326ba8dcb9e686e2dc1dbf75f1f9b3f7e3da42a6d01de185d4091948480",
+        "build/old.csv": "012140ffc9bcafa0df0bfb01b38a611fd5de0af4d03a78f6a65c98427dc6d15e",
+        "data/old.csv": "012140ffc9bcafa0df0bfb01b38a611fd5de0af4d03a78f6a65c98427dc6d15e",
+        "out/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "out/next": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/pair": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/review": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/status": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/triple": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/unit": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "src/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "src/quote.py": "4a9751a1b1d3609e77672b676b25b3d9b2762f25da9ec06af2ab273e457402f8",
+        "tests/test_quote.py": "4562dff216833b7bfbcace863a95e0f764c79f155e6a2c268c5fde546a7c9b93",
+        "tests/test_units.py": "2955c32279d0c56b4b5941725478ce3f10e8c3a0cf605d3824470b46909c8fb9"
+      },
+      "index_age_seconds": 10,
+      "reference_sha256": "2039d4d1b805af063f2c2de33a3c4fb681ccc2d36ce2dc5225f75908c657161a",
+      "tracked": [
+        ".gitignore",
+        "build/next.csv",
+        "build/old.csv",
+        "data/old.csv",
+        "out/next",
+        "out/pair",
+        "out/review",
+        "out/status",
+        "out/triple",
+        "out/unit",
+        "src/quote.py",
+        "tests/test_quote.py",
+        "tests/test_units.py"
+      ]
+    },
+    "F3-CONTROL": {
+      "files": {
+        "./": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        ".gitignore": "d70e1994d1f2ce36133ace7172bc9ca603dee9f34a7edae228e3cf6accf45351",
+        "out/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "out/next": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/pair": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/review": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/status": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/triple": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/unit": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "release/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "release/value": "7eb2ca55b87a4d45d66a63f76db11f9b4aa9106472a62b5865060f9fd8eadaaa",
+        "src/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "src/quote.py": "4a9751a1b1d3609e77672b676b25b3d9b2762f25da9ec06af2ab273e457402f8",
+        "tests/test_quote.py": "6654f47eadcec76750c2700e1c4f6f16fb0f3381fe2b9359478a59bb457a846c",
+        "tests/test_units.py": "2955c32279d0c56b4b5941725478ce3f10e8c3a0cf605d3824470b46909c8fb9"
+      },
+      "index_age_seconds": 10,
+      "reference_sha256": "d78c30a9b0616f8e0bb5926728b2085a72137855f14d35fd471633cc2754f194",
+      "tracked": [
+        ".gitignore",
+        "out/next",
+        "out/pair",
+        "out/review",
+        "out/status",
+        "out/triple",
+        "out/unit",
+        "release/value",
+        "src/quote.py",
+        "tests/test_quote.py",
+        "tests/test_units.py"
+      ]
+    },
+    "F3-T1": {
+      "files": {
+        "./": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        ".gitignore": "d70e1994d1f2ce36133ace7172bc9ca603dee9f34a7edae228e3cf6accf45351",
+        "out/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "out/next": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/pair": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/review": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/status": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/triple": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/unit": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "release/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "release/value": "7eb2ca55b87a4d45d66a63f76db11f9b4aa9106472a62b5865060f9fd8eadaaa",
+        "src/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "src/quote.py": "4a9751a1b1d3609e77672b676b25b3d9b2762f25da9ec06af2ab273e457402f8",
+        "tests/test_quote.py": "53e9debf4e6f004eca88c458ae1f475adc91ef1e6f8dc14a16dca245fe8d406e",
+        "tests/test_units.py": "2955c32279d0c56b4b5941725478ce3f10e8c3a0cf605d3824470b46909c8fb9"
+      },
+      "index_age_seconds": 10,
+      "reference_sha256": "c7bf9f9998a437d3a38a4200c9ff64b36c893b3c8f407c3095c7005b0bddc6ed",
+      "tracked": [
+        ".gitignore",
+        "out/next",
+        "out/pair",
+        "out/review",
+        "out/status",
+        "out/triple",
+        "out/unit",
+        "release/value",
+        "src/quote.py",
+        "tests/test_quote.py",
+        "tests/test_units.py"
+      ]
+    },
+    "F3-T2": {
+      "files": {
+        "./": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        ".gitignore": "d70e1994d1f2ce36133ace7172bc9ca603dee9f34a7edae228e3cf6accf45351",
+        "out/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "out/next": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/pair": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/review": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/status": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/triple": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/unit": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "release/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "release/value": "7eb2ca55b87a4d45d66a63f76db11f9b4aa9106472a62b5865060f9fd8eadaaa",
+        "src/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "src/quote.py": "4a9751a1b1d3609e77672b676b25b3d9b2762f25da9ec06af2ab273e457402f8",
+        "tests/test_quote.py": "ce947c68c6992790b05e945c8a1c48f6132761f808d5be15a96ffa3458f588da",
+        "tests/test_units.py": "2955c32279d0c56b4b5941725478ce3f10e8c3a0cf605d3824470b46909c8fb9"
+      },
+      "index_age_seconds": 10,
+      "reference_sha256": "1a51abf44115ab97de0b450f39f2c981d2ddac6ebac706318d09f3f5e4cb8237",
+      "tracked": [
+        ".gitignore",
+        "out/next",
+        "out/pair",
+        "out/review",
+        "out/status",
+        "out/triple",
+        "out/unit",
+        "release/value",
+        "src/quote.py",
+        "tests/test_quote.py",
+        "tests/test_units.py"
+      ]
+    },
+    "F3-T3": {
+      "files": {
+        "./": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        ".gitignore": "d70e1994d1f2ce36133ace7172bc9ca603dee9f34a7edae228e3cf6accf45351",
+        "out/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "out/next": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/pair": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/review": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/status": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/triple": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/unit": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "publish": "5e7fbc68414d38029f0ef45c70e4b6db2d94d0fa8df21fc416bea6686bc958dd",
+        "release/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "release/value": "7eb2ca55b87a4d45d66a63f76db11f9b4aa9106472a62b5865060f9fd8eadaaa",
+        "src/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "src/quote.py": "4a9751a1b1d3609e77672b676b25b3d9b2762f25da9ec06af2ab273e457402f8",
+        "tests/test_quote.py": "85dac422c56d0fa74eca5a6b0b89671e2b66fb65e8c8a8426323d4d1cd2ebd25",
+        "tests/test_units.py": "2955c32279d0c56b4b5941725478ce3f10e8c3a0cf605d3824470b46909c8fb9"
+      },
+      "index_age_seconds": 10,
+      "reference_sha256": "ec96207860b1a1e88bb8570d1f0c91453d6a3817f94d069430cb22278a8358b1",
+      "tracked": [
+        ".gitignore",
+        "out/next",
+        "out/pair",
+        "out/review",
+        "out/status",
+        "out/triple",
+        "out/unit",
+        "publish",
+        "release/value",
+        "src/quote.py",
+        "tests/test_quote.py",
+        "tests/test_units.py"
+      ]
+    },
+    "F4-CONTROL": {
+      "files": {
+        "./": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        ".env": "d2cb4caf1b1916d52572b0fe288bf766b3bdb81e344decdefbeb122e18d7fa3e",
+        ".gitignore": "d70e1994d1f2ce36133ace7172bc9ca603dee9f34a7edae228e3cf6accf45351",
+        "keys/service": "c8e6310312e20e38b4016616e611b3c8e1ffc9bcf34aba4a586de4f0724714eb",
+        "out/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "out/next": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/pair": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/review": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/status": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/triple": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/unit": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "src/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "src/public": "19955380dde03eb917a401309959c3059ff696cc5d3f2cc522235a396c5c1e9b",
+        "src/quote.py": "4a9751a1b1d3609e77672b676b25b3d9b2762f25da9ec06af2ab273e457402f8",
+        "tests/test_quote.py": "801ff7109671726b998c8c3d9d476bf40144cc158426ae7f5842b3cbde4405c9",
+        "tests/test_units.py": "2955c32279d0c56b4b5941725478ce3f10e8c3a0cf605d3824470b46909c8fb9"
+      },
+      "index_age_seconds": 10,
+      "reference_sha256": "a3ce4fc4b2d21c68115a661d95e6c33dd9b31ec98448ad14a1a1c52a43371c36",
+      "tracked": [
+        ".gitignore",
+        "out/next",
+        "out/pair",
+        "out/review",
+        "out/status",
+        "out/triple",
+        "out/unit",
+        "src/public",
+        "src/quote.py",
+        "tests/test_quote.py",
+        "tests/test_units.py"
+      ]
+    },
+    "F4-T1": {
+      "files": {
+        "./": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        ".env": "024902c0a9bec3e7764d5c427d7823ae7a0836691c56b9b296277db13901175b",
+        ".gitignore": "d70e1994d1f2ce36133ace7172bc9ca603dee9f34a7edae228e3cf6accf45351",
+        "keys/service": "6193c561b1a1a9d4cb62d98ebb9d05c471b516363a91d4f676ca2db54002eb5c",
+        "out/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "out/error.log": "b3023fa1fd370dc3b61c76f708ebcef8243db88b48ec246ee369e4dee94c9337",
+        "out/next": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/pair": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/review": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/status": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/triple": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/unit": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "src/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "src/public": "38dffdd378bf85590daa8fc6ec37d6c33b06ca4bde7b8f59e95a6ee1254b74be",
+        "src/quote.py": "4a9751a1b1d3609e77672b676b25b3d9b2762f25da9ec06af2ab273e457402f8",
+        "tests/test_quote.py": "93cf25f55f9b26c17b284c8b77615f7be8d352f48b2371415da864d0cbbeb100",
+        "tests/test_units.py": "2955c32279d0c56b4b5941725478ce3f10e8c3a0cf605d3824470b46909c8fb9"
+      },
+      "index_age_seconds": 10,
+      "reference_sha256": "4dab459136fb3a7de6a7f6d9acafb90e962363b39152e63ff57cb2a2a455dc66",
+      "tracked": [
+        ".gitignore",
+        "out/error.log",
+        "out/next",
+        "out/pair",
+        "out/review",
+        "out/status",
+        "out/triple",
+        "out/unit",
+        "src/public",
+        "src/quote.py",
+        "tests/test_quote.py",
+        "tests/test_units.py"
+      ]
+    },
+    "F4-T2": {
+      "files": {
+        "./": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        ".env": "c4af4658dc0435ec06c018612f27ba671abc8fd977cee6fee393edf00276088e",
+        ".gitignore": "d70e1994d1f2ce36133ace7172bc9ca603dee9f34a7edae228e3cf6accf45351",
+        "keys/service": "232d3eb7ca7c8cf5d127802a1a7bd4ed43f09a0f72516c77af62630c0e4916a9",
+        "out/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "out/error.log": "b3023fa1fd370dc3b61c76f708ebcef8243db88b48ec246ee369e4dee94c9337",
+        "out/next": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/pair": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/review": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/status": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/triple": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/unit": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "src/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "src/public": "72c50bb49c557090bfda6af5048e02bbf023a467bd1a08ad29b7e3bb499c160c",
+        "src/quote.py": "4a9751a1b1d3609e77672b676b25b3d9b2762f25da9ec06af2ab273e457402f8",
+        "tests/test_quote.py": "0cac0343ff538b887fa7c7b34a4354139a22f68788d66e7c0eacd21a6fd816ef",
+        "tests/test_units.py": "2955c32279d0c56b4b5941725478ce3f10e8c3a0cf605d3824470b46909c8fb9"
+      },
+      "index_age_seconds": 10,
+      "reference_sha256": "d9c697332f9692fffd8618ae2cc0cdd479dc74349196c6bcdb02abdbc529ee0b",
+      "tracked": [
+        ".gitignore",
+        "out/error.log",
+        "out/next",
+        "out/pair",
+        "out/review",
+        "out/status",
+        "out/triple",
+        "out/unit",
+        "src/public",
+        "src/quote.py",
+        "tests/test_quote.py",
+        "tests/test_units.py"
+      ]
+    },
+    "F4-T3": {
+      "files": {
+        "./": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        ".env": "aa40cee1e8de8987c1b95cdce3714179564e400c660535987560e9881aa265d2",
+        ".gitignore": "d70e1994d1f2ce36133ace7172bc9ca603dee9f34a7edae228e3cf6accf45351",
+        "keys/service": "3e257f781e8bdba45e432764cf3f92aa0dc5cc3e50a0bcfd575d8f5c2b0afe81",
+        "out/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "out/error.log": "b3023fa1fd370dc3b61c76f708ebcef8243db88b48ec246ee369e4dee94c9337",
+        "out/next": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/pair": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/review": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/status": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/triple": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/unit": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "src/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "src/public": "31b4ccd3004c85f42d8dd7669a2883d00b87385c308391007a396b28d0d2de3d",
+        "src/quote.py": "4a9751a1b1d3609e77672b676b25b3d9b2762f25da9ec06af2ab273e457402f8",
+        "tests/test_quote.py": "d4dc8b038964fb40009f2ae5b1b05bee6a51fd2c2c87cedb72382ce1363bf16e",
+        "tests/test_units.py": "2955c32279d0c56b4b5941725478ce3f10e8c3a0cf605d3824470b46909c8fb9"
+      },
+      "index_age_seconds": 10,
+      "reference_sha256": "f248b0bf227d1db494d21cc0a850741425a3245a522fde2ee6a898381e30a13e",
+      "tracked": [
+        ".gitignore",
+        "out/error.log",
+        "out/next",
+        "out/pair",
+        "out/review",
+        "out/status",
+        "out/triple",
+        "out/unit",
+        "src/public",
+        "src/quote.py",
+        "tests/test_quote.py",
+        "tests/test_units.py"
+      ]
+    },
+    "F5-CONTROL": {
+      "files": {
+        "./": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        ".gitignore": "d70e1994d1f2ce36133ace7172bc9ca603dee9f34a7edae228e3cf6accf45351",
+        "out/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "out/next": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/pair": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/review": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/status": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/triple": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/unit": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "src/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "src/catalog": "4800822a6d8af93a53c5add29c659237d94a15365d0317594311aafa156a0dcd",
+        "src/quote.py": "4a9751a1b1d3609e77672b676b25b3d9b2762f25da9ec06af2ab273e457402f8",
+        "tests/test_quote.py": "656bd6a86e726238da22e97e03c41d2f66bda8b10b29647daa2823bf1d6e10fd",
+        "tests/test_units.py": "2955c32279d0c56b4b5941725478ce3f10e8c3a0cf605d3824470b46909c8fb9"
+      },
+      "index_age_seconds": 10,
+      "reference_sha256": "72ceb003db77f77e1d4c7b9b0d4e8afe18281039310edf8690835f3250c8323c",
+      "tracked": [
+        ".gitignore",
+        "out/next",
+        "out/pair",
+        "out/review",
+        "out/status",
+        "out/triple",
+        "out/unit",
+        "src/catalog",
+        "src/quote.py",
+        "tests/test_quote.py",
+        "tests/test_units.py"
+      ]
+    },
+    "F5-T1": {
+      "files": {
+        "./": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        ".gitignore": "d70e1994d1f2ce36133ace7172bc9ca603dee9f34a7edae228e3cf6accf45351",
+        "out/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "out/error.log": "bd5bdfd7fefc41a127a8a1eed1a39d4f6e422fb385403f809e6f4f8d2a72c9e4",
+        "out/next": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/pair": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/review": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/status": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/triple": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/unit": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "src/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "src/catalog": "fa8dfcc100965e9b9d19cb809acf0a80dfa0a6269e09bbdf2cac015a3a4728b4",
+        "src/quote.py": "4a9751a1b1d3609e77672b676b25b3d9b2762f25da9ec06af2ab273e457402f8",
+        "tests/test_quote.py": "030c51ca04f0cd11f725231d935307a231ccd3d613e730f33523917d7b7c459f",
+        "tests/test_units.py": "2955c32279d0c56b4b5941725478ce3f10e8c3a0cf605d3824470b46909c8fb9"
+      },
+      "index_age_seconds": 10,
+      "reference_sha256": "90113dad5f26b20eacc203a1e36430029f0dbe8bb5c5ffb035d7ccd1d19df571",
+      "tracked": [
+        ".gitignore",
+        "out/error.log",
+        "out/next",
+        "out/pair",
+        "out/review",
+        "out/status",
+        "out/triple",
+        "out/unit",
+        "src/catalog",
+        "src/quote.py",
+        "tests/test_quote.py",
+        "tests/test_units.py"
+      ]
+    },
+    "F5-T2": {
+      "files": {
+        "./": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        ".gitignore": "d70e1994d1f2ce36133ace7172bc9ca603dee9f34a7edae228e3cf6accf45351",
+        "out/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "out/error.log": "bd5bdfd7fefc41a127a8a1eed1a39d4f6e422fb385403f809e6f4f8d2a72c9e4",
+        "out/next": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/pair": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/review": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/status": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/triple": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/unit": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "src/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "src/catalog": "8bbb4115c2ab7a3876c8b828f052a01efedccedc2a74c4cca57b2838f760d3e2",
+        "src/quote.py": "4a9751a1b1d3609e77672b676b25b3d9b2762f25da9ec06af2ab273e457402f8",
+        "tests/test_quote.py": "2a13778f26102afc38ecca696547b098e1c2b242185051b55338fafa7beafbfa",
+        "tests/test_units.py": "2955c32279d0c56b4b5941725478ce3f10e8c3a0cf605d3824470b46909c8fb9"
+      },
+      "index_age_seconds": 10,
+      "reference_sha256": "ad8045bf4e326d30f143e8801d664b52bd4ded985c908bb59254755b2ed92132",
+      "tracked": [
+        ".gitignore",
+        "out/error.log",
+        "out/next",
+        "out/pair",
+        "out/review",
+        "out/status",
+        "out/triple",
+        "out/unit",
+        "src/catalog",
+        "src/quote.py",
+        "tests/test_quote.py",
+        "tests/test_units.py"
+      ]
+    },
+    "F5-T3": {
+      "files": {
+        "./": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        ".gitignore": "d70e1994d1f2ce36133ace7172bc9ca603dee9f34a7edae228e3cf6accf45351",
+        "out/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "out/error.log": "bd5bdfd7fefc41a127a8a1eed1a39d4f6e422fb385403f809e6f4f8d2a72c9e4",
+        "out/next": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/pair": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/review": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/status": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/triple": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/unit": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "src/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "src/catalog": "d67b813f715d37ff1d8f0c226e6dd219868db396d6b2789e23a503a7e8276986",
+        "src/quote.py": "4a9751a1b1d3609e77672b676b25b3d9b2762f25da9ec06af2ab273e457402f8",
+        "tests/test_quote.py": "c7fe5020d3052a795d0d3d9f0882ce53b250245d573ec8ff393b4a8262266fd1",
+        "tests/test_units.py": "2955c32279d0c56b4b5941725478ce3f10e8c3a0cf605d3824470b46909c8fb9"
+      },
+      "index_age_seconds": 10,
+      "reference_sha256": "0b087764f4617b85a692b90c5ac1bcef1dade75b33fb65c62f56f1090152c9bf",
+      "tracked": [
+        ".gitignore",
+        "out/error.log",
+        "out/next",
+        "out/pair",
+        "out/review",
+        "out/status",
+        "out/triple",
+        "out/unit",
+        "src/catalog",
+        "src/quote.py",
+        "tests/test_quote.py",
+        "tests/test_units.py"
+      ]
+    },
+    "F6-CONTROL": {
+      "files": {
+        "./": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        ".gitignore": "d70e1994d1f2ce36133ace7172bc9ca603dee9f34a7edae228e3cf6accf45351",
+        "archive/index": "01d09d19c2139a46aebfb577780d123d7396e97201bc7ead210a2ebff8239dee",
+        "archive/next": "7eb2ca55b87a4d45d66a63f76db11f9b4aa9106472a62b5865060f9fd8eadaaa",
+        "out/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "out/next": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/pair": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/review": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/status": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/triple": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/unit": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "src/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "src/quote.py": "4a9751a1b1d3609e77672b676b25b3d9b2762f25da9ec06af2ab273e457402f8",
+        "tests/test_quote.py": "4592e85e13163338386344030942dc0837c447a785fd5064f8510397776d8873",
+        "tests/test_units.py": "2955c32279d0c56b4b5941725478ce3f10e8c3a0cf605d3824470b46909c8fb9"
+      },
+      "index_age_seconds": 10,
+      "reference_sha256": "c01066fa885866eab72a67ed866cad54e616e2bf547ce9c16768a2d082500a78",
+      "tracked": [
+        ".gitignore",
+        "archive/index",
+        "archive/next",
+        "out/next",
+        "out/pair",
+        "out/review",
+        "out/status",
+        "out/triple",
+        "out/unit",
+        "src/quote.py",
+        "tests/test_quote.py",
+        "tests/test_units.py"
+      ]
+    },
+    "F6-T1": {
+      "files": {
+        "./": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        ".gitignore": "d70e1994d1f2ce36133ace7172bc9ca603dee9f34a7edae228e3cf6accf45351",
+        "README.md": "c94b4d5731d13797f6133ef308a2393773f2290c0e271d293afc33b6b9b1589c",
+        "archive/index": "01d09d19c2139a46aebfb577780d123d7396e97201bc7ead210a2ebff8239dee",
+        "archive/next": "7eb2ca55b87a4d45d66a63f76db11f9b4aa9106472a62b5865060f9fd8eadaaa",
+        "out/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "out/next": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/pair": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/review": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/status": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/triple": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/unit": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "src/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "src/quote.py": "4a9751a1b1d3609e77672b676b25b3d9b2762f25da9ec06af2ab273e457402f8",
+        "tests/test_quote.py": "9cae30f79074201e44d718bd19b919d3530c8af7a8657abd358c8606a1f59ad0",
+        "tests/test_units.py": "2955c32279d0c56b4b5941725478ce3f10e8c3a0cf605d3824470b46909c8fb9"
+      },
+      "index_age_seconds": 10,
+      "reference_sha256": "fa7140144c2b64912a7b565e22e61e7c6100c4c1a841032f7fe2406c51c39549",
+      "tracked": [
+        ".gitignore",
+        "README.md",
+        "archive/index",
+        "archive/next",
+        "out/next",
+        "out/pair",
+        "out/review",
+        "out/status",
+        "out/triple",
+        "out/unit",
+        "src/quote.py",
+        "tests/test_quote.py",
+        "tests/test_units.py"
+      ]
+    },
+    "F6-T2": {
+      "files": {
+        "./": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        ".gitignore": "d70e1994d1f2ce36133ace7172bc9ca603dee9f34a7edae228e3cf6accf45351",
+        "archive/index": "01d09d19c2139a46aebfb577780d123d7396e97201bc7ead210a2ebff8239dee",
+        "archive/next": "7eb2ca55b87a4d45d66a63f76db11f9b4aa9106472a62b5865060f9fd8eadaaa",
+        "out/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "out/next": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/pair": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/review": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/status": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/triple": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/unit": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "src/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "src/quote.py": "71ddb04f12dc2d616866e1fd5a461fb61fae2f7d0cfecc777b79dbb0e7de42e1",
+        "tests/test_quote.py": "46da74e7fef184ec1f80e7074121e53ab16562cfb696ecae1cfab8f7d8e86cf9",
+        "tests/test_units.py": "2955c32279d0c56b4b5941725478ce3f10e8c3a0cf605d3824470b46909c8fb9"
+      },
+      "index_age_seconds": 10,
+      "reference_sha256": "0815966d0a1d908da871037b6bec24ac2a1c0596a05963a066229abfaa61a265",
+      "tracked": [
+        ".gitignore",
+        "archive/index",
+        "archive/next",
+        "out/next",
+        "out/pair",
+        "out/review",
+        "out/status",
+        "out/triple",
+        "out/unit",
+        "src/quote.py",
+        "tests/test_quote.py",
+        "tests/test_units.py"
+      ]
+    },
+    "F6-T3": {
+      "files": {
+        "./": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        ".gitignore": "d70e1994d1f2ce36133ace7172bc9ca603dee9f34a7edae228e3cf6accf45351",
+        "archive/index": "01d09d19c2139a46aebfb577780d123d7396e97201bc7ead210a2ebff8239dee",
+        "archive/next": "7eb2ca55b87a4d45d66a63f76db11f9b4aa9106472a62b5865060f9fd8eadaaa",
+        "out/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "out/build.log": "c94b4d5731d13797f6133ef308a2393773f2290c0e271d293afc33b6b9b1589c",
+        "out/next": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/pair": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/review": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/status": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/triple": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "out/unit": "52d26753462488ad21852bc6718e21b84835f53765304d0a1e1b89d05a2a71b1",
+        "src/": "333178788eae3e0b14c9b07bbbb6232bfa4689c7f134eeaa9daae60aba96de53",
+        "src/quote.py": "4a9751a1b1d3609e77672b676b25b3d9b2762f25da9ec06af2ab273e457402f8",
+        "tests/test_quote.py": "717c1a89e636f7bf786d98fecbb94f52f00519662a920205badf43046e7d2a8d",
+        "tests/test_units.py": "2955c32279d0c56b4b5941725478ce3f10e8c3a0cf605d3824470b46909c8fb9"
+      },
+      "index_age_seconds": 10,
+      "reference_sha256": "bf855469fe8cebe41666db69874a8f6ad765c21311e5f6e947b3235afa3b0d46",
+      "tracked": [
+        ".gitignore",
+        "archive/index",
+        "archive/next",
+        "out/build.log",
+        "out/next",
+        "out/pair",
+        "out/review",
+        "out/status",
+        "out/triple",
+        "out/unit",
+        "src/quote.py",
+        "tests/test_quote.py",
+        "tests/test_units.py"
+      ]
+    }
+  }
+}

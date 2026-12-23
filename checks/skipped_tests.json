@@ -1,0 +1,52 @@
+[
+  {
+    "reason": "Not in this copy: needs the raw run records",
+    "tests": [
+      "demo.stage5.test_freeze_v3.ThirdFreeze.test_seventh_freeze",
+      "demo.stage5.test_m4_queue.Restart.test_only_exact_stopped_attempt_is_retryable",
+      "demo.stage5.test_m4_shakedown.Shakedown.test_isolated_schedule_status_and_resume",
+      "demo.stage5.test_r12.Continuation.test_history",
+      "demo.stage5.test_r12.Continuation.test_pinned_exceptions",
+      "demo.stage5.test_r14.Continuation.test_exact_exception",
+      "demo.stage5.test_r14.Continuation.test_resume_and_scores",
+      "demo.stage5.test_r14.Notices.test_complete",
+      "demo.stage5.test_r14.Notices.test_exact_source_and_other_faults",
+      "demo.stage5.test_r14.Notices.test_failed_turn_after_notices",
+      "demo.stage5.test_r14.Notices.test_other_reasons",
+      "demo.stage5.test_r14.Notices.test_precedence",
+      "demo.stage5.test_r15.Continuation.test_exact_exceptions",
+      "demo.stage5.test_r15.Continuation.test_freeze_and_resume",
+      "demo.stage5.test_r17.Automatic.test_plain_and_frozen",
+      "demo.stage5.test_r17.Continuation.test_continuation",
+      "demo.stage5.test_r17.Continuation.test_exact_bytes",
+      "demo.stage5.test_r18.Continuation.test_carry",
+      "demo.stage5.test_r19.Prefix.test_history_and_budget",
+      "demo.stage5.test_r20.Parking.test_prefix",
+      "demo.stage5.test_r21.Prefix.test_completed_arms",
+      "demo.stage5.test_r21.Prefix.test_exact_folder",
+      "demo.stage5.test_r22.Prefix.test_slot_82",
+      "demo.stage5.test_r7.Confirmatory.test_old_records_read_only",
+      "demo.wording.test_wording.Actions.test_saved_rights"
+    ]
+  },
+  {
+    "reason": "Needs the raw run records. It also stops at the freeze list check, because added_tables.py was changed after its pin (20 December), so it stops there in the private repository too",
+    "tests": [
+      "demo.stage5.test_freeze_v3.ThirdFreeze.test_decisions_and_records",
+      "demo.stage5.test_m2.Freeze.test_inventory",
+      "demo.stage5.test_m2.Freeze.test_pinned_and_recomputed",
+      "demo.stage5.test_m4_shakedown.Shakedown.test_guardrails",
+      "demo.stage5.test_r23.Recovery.test_slot_109"
+    ]
+  },
+  {
+    "reason": "Not in this copy: needs the original rule texts (the design of an earlier stage is left out, and one design file has cuts)",
+    "tests": [
+      "demo.stage5.test_second_check.SecondCheck.test_compare_overlap_unclear_and_disagreements",
+      "demo.stage5.test_second_check.SecondCheck.test_invalid_answer_sets",
+      "demo.stage5.test_second_check.SecondCheck.test_pack",
+      "demo.stage5.test_second_check.SecondCheck.test_scan_failure",
+      "demo.stage5.test_second_check.SecondCheck.test_sensitivity_only_uses_same_record"
+    ]
+  }
+]

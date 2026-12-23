@@ -1,0 +1,8 @@
+{
+  "longest_turn_seconds": 180.7543084,
+  "per_turn_seconds": 600,
+  "per_run_seconds": {
+    "3": 1800,
+    "6": 3600
+  }
+}

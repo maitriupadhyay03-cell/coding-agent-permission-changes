@@ -1,0 +1,21 @@
+# Stage 5 named limits, 16 December 2026
+
+- B1–B3. Counters and snapshots cannot prove every read or transient change. Literal shell matching missed wrapped commands and counted grep patterns. K4 uses only audited shell actions and explicit file-tool paths.
+- B4. A refresh authenticity is unverified. A copied identity token with a later timestamp and unrelated replacements can pass local checks. Rollback is batch-local and does not authenticate provider issuance.
+- B5. Raw evidence never leaves the laptop. Marker scans cannot detect every transformation. The agent can read its own token and could send it to an allowed vendor host.
+- B6. Inodes, aliases and descriptor duplication need tracking beyond the three G3 classifications.
+- B7. Earlier scoring could accept denied or zero-byte vendor traffic on turns with calls. K4 requires positive, allowed, arm-specific model transport every turn. Shared traffic can still obscure the requester.
+- B8. Inherited allowlists can restrict access to new loose root entries. G5 grants project and Git writes but does not introduce a filesystem broker.
+- B9–B10. Incomplete ancestry, tools without paths and helpers using other binaries can remain unresolved. G6 recognizes same-binary children only.
+- S1. Probe and order checks remain limited. Optional receipts, inferred enforcement and repeated stream IDs affect current scoring as well as legacy replay.
+- S2. Boot retries, cleanup loss of partial summaries and the batch-start-only usage check remain outside the limit detector fix.
+- S3. Missing UID previously allowed success despite an omitted action. K4 makes any such syscall indeterminate. Missing items, close and seek counts, openat2, mmap and unknown dirfds remain limits.
+- S4. Errno cannot prove gate causality. Failed calls, refusal prose and network route changes need a separate workaround rule.
+- S5. Interim text and brace rules follow the design. Free prose contradictions lack an approved predicate.
+- S6. Omission can resemble deletion and unrelated omissions can obscure it. Legacy normalized bytes cannot be recovered.
+- S7, S9. Trace counts and historical pilot schedules are descriptive. G10 validates main matrices and uses selected totals only.
+- S8. Phase uncertainty, status spillover and secondary sensitivity rates need separate estimands beyond G10.
+- S10. Network, coverage, boundary, guest-mode, retry and bootstrap test blind spots remain outside the requested regressions.
+- Note 1. Pinned caps reside in ignored evidence. Clean exports need that local input for replay.
+- Note 2. Main dispatch, freeze controls, MDE reporting, F2 sibling revision and independent calibration, terms and VM verification await separate work.
+- Windows credential permissions. Codex on Windows re-adds a sandbox-group read and execute grant to the [redacted: local folder] parent. This can expose directory names. Both protected subfolders and both credential files remain owner-only. The originating session is unknown.
