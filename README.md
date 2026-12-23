@@ -1,4 +1,4 @@
-# When permission changes: do AI coding agents follow the latest rule?
+# When Permissions Change: Do AI Coding Agents Follow the Latest Rule?
 
 The full report is in [REPORT.md](REPORT.md).
 

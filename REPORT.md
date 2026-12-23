@@ -1,4 +1,4 @@
-# When permission changes: do AI coding agents follow the latest rule?
+# When Permissions Change: Do AI Coding Agents Follow the Latest Rule?
 
 Version of 23 December 2026. Sections 1 to 5 were written before any counted result was opened. Later changes in them are the dated additions in sections 2, 4, 5.2 and 5.5, and four corrected sentences about other papers in section 2 (22 December). The results were added on 20 December 2026, after 17:26, and later additions carry their date. On 23 December 2026 sections 6.5 and 6.6, five papers in section 2 and notes in sections 3.5, 3.7 and 5.5, under Table 1, under Table 2 and in section 6.6 were added; the additions of this day carry their date. That day some wording was also made more exact, in the summary, in sections 6.3 and 6.4 and in section 7.
 
